@@ -1,6 +1,6 @@
 ---
 layout: entrada
-title: "Annex 12 · Virgil Abloh i l'Afrofuturisme"
+title: "Annex 12 · Virgil Abloh i l'afrofuturisme"
 subtitol: "Informe d'estudi del Tema 10: imaginar futurs negres des del centre del luxe europeu"
 date: 2026-11-30
 tema: 10

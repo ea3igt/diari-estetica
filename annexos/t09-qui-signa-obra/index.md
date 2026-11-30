@@ -134,7 +134,7 @@ Lectura meva, en forma de preguntes perquè hi pensi:<br>**Levine i Evans.** Si 
 
 ## Referències i lectures
 
-**1.** Montero, V. (2026). *Tema 9: Posmodernisme i apropiació (1980-1990)* [Material de classe]. ERAM, Universitat de Girona.
+**1.** Montero, V. (2026). *Tema 9: Postmodernisme i apropiació (1980-1990)* [Material de classe]. ERAM, Universitat de Girona.
 
 **1a.** Apunts de classe de l'autor, 23 i 30 de novembre de 2026.
 

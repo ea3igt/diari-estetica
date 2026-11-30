@@ -124,7 +124,7 @@ Umberto Eco, *Opera aperta* (1962): la idea d'obra oberta, que l'espectador comp
 Referències amb dades bibliogràfiques d'estil APA i numeració interna per facilitar la consulta. Consulta web: 9 de novembre de 2026. Quan només he consultat una font d'orientació (Wikipedia), ho indico.
 {: .annex-avis}
 
-**1.** Montero, V. (2026). *Tema 7: El cos com a camp de batalla: performance i body art entre 1960 i 1980 (i més enllà)* [Material de classe]. ERAM, Universitat de Girona.
+**1.** Montero, V. (2026). *Tema 7: El cos com a camp de batalla: performance i body art (1960-1980)* [Material de classe]. ERAM, Universitat de Girona.
 
 **1a.** Apunts manuscrits de la classe del 9 de novembre de 2026 (llibreta, pàg. 85-87).
 

@@ -1,6 +1,6 @@
 ---
 layout: entrada
-title: "Art modern i ready-made: dos segles en un Timeline"
+title: "Art modern i ready-made: dos segles en una línia del temps"
 subtitol: "Fonaments de l'estètica moderna i el recorregut dels moviments artístics de 1800 a 2000"
 date: 2026-09-21
 tema: 1

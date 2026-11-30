@@ -84,7 +84,7 @@ L'últim punt dels apunts, Virgil Abloh, va ser la presentació que vaig fer jo 
 
 ## 2. Què he triat treballar
 
-Per a la classe vaig preparar una presentació, *Virgil Abloh i l'Afrofuturisme*, amb una pregunta: l'obra d'Abloh es pot llegir com a afrofuturista? Abloh (1980-2021), fill d'immigrants ghanesos, va fundar Off-White i va ser el primer home negre al capdavant de la línia masculina de Louis Vuitton. Em va interessar perquè ajunta tres coses del curs: el ready-made de Duchamp, l'apropiació del Tema 9 i les polítiques d'identitat d'aquest tema.
+Per a la classe vaig preparar una presentació, *Virgil Abloh i l'afrofuturisme*, amb una pregunta: l'obra d'Abloh es pot llegir com a afrofuturista? Abloh (1980-2021), fill d'immigrants ghanesos, va fundar Off-White i va ser el primer home negre al capdavant de la línia masculina de Louis Vuitton. Em va interessar perquè ajunta tres coses del curs: el ready-made de Duchamp, l'apropiació del Tema 9 i les polítiques d'identitat d'aquest tema.
 
 En va sortir un informe d'estudi, que és a l'[Annex 12]({{ '/annexos/t10-abloh-afrofuturisme/' | relative_url }}).
 

@@ -166,7 +166,7 @@ Obres de la classe. Totes tenen drets vigents: se'n dona la fitxa i, quan n'hi h
 
 ## 9. Referències
 
-[^montero]: Montero, V. (2026). *Tema 7: El cos com a camp de batalla: performance i body art entre 1960 i 1980 (i més enllà)* [Material de classe]. ERAM, Universitat de Girona.
+[^montero]: Montero, V. (2026). *Tema 7: El cos com a camp de batalla: performance i body art (1960-1980)* [Material de classe]. ERAM, Universitat de Girona.
 [^wiesbaden]: Landeshauptstadt Wiesbaden. (s. d.). *Fluxus*. Stadtlexikon. [https://www.wiesbaden.de/en/stadtlexikon/stadtlexikon-a-z/fluxus](https://www.wiesbaden.de/en/stadtlexikon/stadtlexikon-a-z/fluxus)
 [^maciunas]: Maciunas, G. (1962). *Duet for full bottle and wine glass and Solo for rich man* [Partitura]. The Museum of Modern Art. Enregistrament: Apartment House. (2014). *Muzikos notacijos sistemos = Musical scoring systems* [CD]. Lithuanian Music Information and Publishing Centre. [Fondazione Bonotto](https://www.fondazionebonotto.org/cn/collection/fluxus/maciunasgeorge/8783.html)
 [^cutpiece]: *Cut Piece (1964)*. (s. d.). A *Wikipedia*. [https://en.wikipedia.org/wiki/Cut_Piece_1964](https://en.wikipedia.org/wiki/Cut_Piece_1964) (consulta d'orientació)

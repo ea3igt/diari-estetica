@@ -26,7 +26,7 @@ Cada sessió de classe és una entrada del diari. Quan un tema m'ha portat a est
 </thead>
 <tbody>
 {% for e in entrades %}
-{% assign anx = annexos | where: "tema", e.tema %}
+{% assign anx = annexos | where: "tema", e.tema | sort: "title" %}
 <tr>
 {% assign t = site.data.temes | where: "num", e.tema | first %}
 <td class="col-tema"><span class="num-tema">{{ e.tema | prepend: "0" | slice: -2, 2 }}</span>{% if t %}<span class="titol-tema">{% if t.moodle %}<a href="{{ t.moodle }}" target="_blank" rel="noopener" title="Diapositives de la professora al Moodle (cal accés al curs)">{{ t.titol }}</a>{% else %}{{ t.titol }}{% endif %}</span>{% endif %}</td>

@@ -149,7 +149,7 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Exce
 
 ## 9. Referències
 
-[^montero]: Montero, V. (2026). *Tema 9: Posmodernisme i apropiació (1980-1990)* [Material de classe]. ERAM, Universitat de Girona.
+[^montero]: Montero, V. (2026). *Tema 9: Postmodernisme i apropiació (1980-1990)* [Material de classe]. ERAM, Universitat de Girona.
 [^lyotard]: Lyotard, J.-F. (1979). *La condition postmoderne: Rapport sur le savoir*. Les Éditions de Minuit.
 [^jameson]: Jameson, F. (1991). *Postmodernism, or, the cultural logic of late capitalism*. Duke University Press.
 [^baudrillard]: Baudrillard, J. (1981). *Simulacres et simulation*. Galilée.
