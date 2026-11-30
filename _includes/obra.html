@@ -1,5 +1,5 @@
 {% comment %}
-Fitxa d'obra. Paràmetres: img (ruta relativa a la pàgina, opcional), autor, titol, any, tecnica, museu, font, text, enllac (opcional).
+Fitxa d'obra. Paràmetres: img (ruta relativa a la pàgina, opcional), autor, titol, any, tecnica, museu, font, text, enllac (opcional), domini_public (opcional: obra lliure de drets que es mostra sense imatge).
 Sense img: fitxa només de text (obres amb drets vigents); amb enllac, afegeix un enllaç per veure l'obra a la font.
 Ús: {% include obra.html img="img/x.jpg" autor="..." titol="..." any="..." tecnica="..." museu="..." font="..." text="..." %}
 {% endcomment %}
@@ -12,6 +12,6 @@ Sense img: fitxa només de text (obres amb drets vigents); amb enllac, afegeix u
     {% if include.tecnica or include.museu %}<p class="obra-dades">{{ include.tecnica }}{% if include.tecnica and include.museu %} · {% endif %}{{ include.museu }}</p>{% endif %}
     {% if include.text %}<p class="obra-text">{{ include.text }}</p>{% endif %}
     {% if include.font %}<p class="obra-font">Imatge: {{ include.font }}</p>{% endif %}
-    {% if include.enllac %}<p class="obra-font"><a href="{{ include.enllac }}">Veure l'obra a la font</a> (obra amb drets vigents: no es reprodueix)</p>{% elsif include.img == nil %}<p class="obra-font">Obra amb drets vigents: no es reprodueix.</p>{% endif %}
+    {% if include.domini_public %}{% if include.enllac %}<p class="obra-font"><a href="{{ include.enllac }}">Veure l'obra a la font</a> (obra en domini públic)</p>{% endif %}{% elsif include.enllac %}<p class="obra-font"><a href="{{ include.enllac }}">Veure l'obra a la font</a> (obra amb drets vigents: no es reprodueix)</p>{% elsif include.img == nil %}<p class="obra-font">Obra amb drets vigents: no es reprodueix.</p>{% endif %}
   </figcaption>
 </figure>

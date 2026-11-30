@@ -112,7 +112,7 @@ Si refotografio una imatge, de qui és? Què passa quan algú veu a les meves fo
 
 Obres de la classe i obres representatives dels artistes que hi van sortir. Excepte la de David, totes tenen drets vigents: se'n dona la fitxa i, quan n'hi ha, l'enllaç a la font.
 
-{% include obra.html autor="Jacques-Louis David" titol="Bonaparte travessant els Alps pel Gran Sant Bernat" any="1801" tecnica="Oli sobre tela" museu="Musée national des châteaux de Malmaison et Bois-Préau, Rueil-Malmaison (primera versió)" text="El retrat de propaganda per excel·lència: el cavall encabritat, la capa al vent i el nom de Bonaparte gravat a la roca al costat dels d'Anníbal i Carlemany." %}
+{% include obra.html autor="Jacques-Louis David" titol="Bonaparte travessant els Alps pel Gran Sant Bernat" any="1801" tecnica="Oli sobre tela" museu="Musée national des châteaux de Malmaison et Bois-Préau, Rueil-Malmaison (primera versió)" domini_public="si" enllac="https://brooklynmuseum.org/exhibitions/david_wiley" text="El retrat de propaganda per excel·lència: el cavall encabritat, la capa al vent i el nom de Bonaparte gravat a la roca al costat dels d'Anníbal i Carlemany." %}
 
 {% include obra.html autor="Kehinde Wiley" titol="Napoleon Leading the Army over the Alps" any="2005" tecnica="Oli sobre tela, 274,3 × 274,3 cm" museu="Brooklyn Museum, Nova York (2015.53)" text="La mateixa composició, un altre protagonista. La citació no copia: pregunta qui ha tingut dret a ser pintat com un heroi." enllac="https://www.brooklynmuseum.org/opencollection/objects/169803" %}
 

@@ -12,6 +12,8 @@ title: Inici
 Aquest diari recull, sessió a sessió, el meu recorregut per l'assignatura: els apunts presos a classe, els conceptes que he volgut aprofundir, les obres amb què els he relacionat i el que n'he pensat.
 {: .en-una-frase}
 
+Com he fet el diari i com hi he fet servir la IA: [Metodologia]({{ '/metodologia/' | relative_url }}).
+
 ## Entrades i informes
 
 Cada sessió de classe és una entrada del diari. Quan un tema m'ha portat a estudiar-lo més a fons, l'informe complet hi apareix al costat com a annex.

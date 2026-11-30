@@ -70,7 +70,7 @@ Reivindicar-la com a «gironina» també seria una apropiació: va néixer a Ang
 
 ### *Tránsito en espiral*
 
-{% include obra.html autor="Remedios Varo" titol="Tránsito en espiral" any="1962" tecnica="Oli sobre masonita · 100 × 115 cm" museu="Col·lecció particular, Nova York" text="A classe en vaig anotar: un recorregut vital; l'espiral i les formes naturals; animals (?); les barques i una pregunta, qui t'acompanya?; els colors (?); la tracció, a vela o humana; i dos camins per arribar al mateix lloc." %}
+{% include obra.html autor="Remedios Varo" titol="Tránsito en espiral" any="1962" tecnica="Oli sobre masonita · 100 × 115 cm" museu="Col·lecció particular, Nova York" enllac="https://www.remediosvaro.art/paintings/transito-en-espiral" text="A classe en vaig anotar: un recorregut vital; l'espiral i les formes naturals; animals (?); les barques i una pregunta, qui t'acompanya?; els colors (?); la tracció, a vela o humana; i dos camins per arribar al mateix lloc." %}
 
 Mirant-la amb calma, les preguntes dels apunts tenen resposta. Hi ha animals blancs, que semblen cabres o ovelles, als prats de l'interior. Gairebé cada barca porta un sol viatger, encaputxat. Algunes van a vela i una altra la mou el viatger pedalant, amb una roda de pales. I la ciutat, càlida, contrasta amb el mar i el cel freds i tempestuosos. El viatge és solitari, però tothom va pel mateix canal.
 {: .aplicacio data-label="Observació"}

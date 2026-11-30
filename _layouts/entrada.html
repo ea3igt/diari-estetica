@@ -9,5 +9,5 @@ layout: default
     <p class="entrada-data">{{ page.date | date: "%d/%m/%Y" }}</p>
   </header>
   {{ content }}
-  {% if page.us_ia %}<p class="us-ia">{{ page.us_ia }}</p>{% endif %}
+  {% if page.us_ia %}{% capture enllac_met %}Detall a la <a href="{{ '/metodologia/' | relative_url }}">metodologia</a>.{% endcapture %}<p class="us-ia">{{ page.us_ia | replace: "Detall a la metodologia.", enllac_met }}</p>{% endif %}
 </article>
