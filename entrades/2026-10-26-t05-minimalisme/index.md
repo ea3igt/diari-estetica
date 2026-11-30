@@ -113,9 +113,9 @@ Obres de la classe. Totes tenen drets vigents: se'n dona la fitxa i l'enllaç a 
 
 {% include obra.html autor="Bruce Nauman" titol="The True Artist Helps the World by Revealing Mystic Truths (Window or Wall Sign)" any="1967" tecnica="Neó" museu="Philadelphia Museum of Art" text="Una espiral de neó amb la frase «El veritable artista ajuda el món revelant veritats místiques», en el llenguatge dels rètols comercials. No queda clar si és sincera o irònica, i aquesta ambigüitat és part de l'obra." enllac="https://philamuseum.org/collection/object/31965" %}
 
-<!-- Seccions 5 (reflexió personal), 6 (gest visual) i 7 (escrit experimental): pendents. Les escriu Cesc. -->
+<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
 
-## 8. Fils oberts
+## 6. Fils oberts
 
 - **Judd, Morris i Merleau-Ponty: l'obra que no es mira, s'experimenta.** Si l'obra minimalista refusa ser imatge, què en queda quan la fotografiem?
 - **«Com més simple, més hi posa l'espectador».** Es pot provar amb la meva pròpia fotografia.
@@ -123,7 +123,7 @@ Obres de la classe. Totes tenen drets vigents: se'n dona la fitxa i l'enllaç a 
 - **El silenci visual de Jil Sander** i la meva feina com a fotògraf de Qstura.
 - **Videoart: el cos i el temps** en Paik i Nauman.
 
-## 9. Referències
+## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 5: Minimalisme i reducció conceptual (1950-1970)* [Material de classe]. ERAM, Universitat de Girona.
 [^tate]: Tate. (2009). *Robert Morris: Bodyspacemotionthings* [Exposició]. [https://www.tate.org.uk/whats-on/tate-modern/exhibition/robert-morris-bodyspacemotionthings](https://www.tate.org.uk/whats-on/tate-modern/exhibition/robert-morris-bodyspacemotionthings)

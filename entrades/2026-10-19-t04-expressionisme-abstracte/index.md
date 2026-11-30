@@ -102,9 +102,9 @@ L'escala també compta: Newman i Rothko pensaven la mida i la distància com a p
 L'exercici de classe «Rastres del moviment» demana mostrar l'empremta del gest sense mostrar clarament la persona.[^montero] La segona via s'hi acosta, però una imatge amb la ballarina ben visible no compliria aquesta condició. Són dos objectius diferents.
 {: .objeccio}
 
-<!-- Seccions 5 (reflexió personal), 6 (gest visual) i 7 (escrit experimental): les escriu Cesc. -->
+<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
 
-## 8. Fils oberts
+## 6. Fils oberts
 
 - **La meva posició:** cap a on m'inclino, la presència de Newman o la immersió de Rothko, i què demana el meu projecte.
 - **John Cage i *Silence*:** als apunts vaig escriure «analitzar, estudiar, aprofundir».
@@ -112,7 +112,7 @@ L'exercici de classe «Rastres del moviment» demana mostrar l'empremta del gest
 - **Formalisme contra existencialisme:** Greenberg i Rosenberg, i què vol dir per a la fotografia deixar de ser una «finestra».
 - **Kristeva:** si els seus conceptes de semiòtic i simbòlic tenen a veure amb el sentiment oceànic.
 
-## 9. Referències
+## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 4: L'expressionisme abstracte (1940-1950)* [Material de classe]. ERAM, Universitat de Girona.
 [^burke]: Burke, E. (1887). A philosophical inquiry into the origin of our ideas of the sublime and beautiful. A *The works of the Right Honourable Edmund Burke* (vol. 1). John C. Nimmo. (Obra original publicada el 1757). [https://www.gutenberg.org/files/15043/15043-h/15043-h.htm](https://www.gutenberg.org/files/15043/15043-h/15043-h.htm)

@@ -81,15 +81,13 @@ Tres obres del Timeline que ho expliquen bé:
 A classe em va interessar el Constructivisme rus perquè no tenia gaire clar què era. El vaig relacionar amb la Nova Objectivitat alemanya.
 {: .veu}
 
-<!-- Seccions 6 i 7 (veu pròpia): pendents de Cesc. Si no n'hi ha, no es publiquen. -->
-
-## 8. Fils oberts
+## 6. Fils oberts
 
 - El Constructivisme rus i la Nova Objectivitat alemanya, per treballar més endavant. Una pista que hi lliga: el 1928 la revista *Sovetskoe foto* va acusar Rodchenko d'haver copiat temes i composicions de Moholy-Nagy i d'Albert Renger-Patzsch, un dels fotògrafs de la Nova Objectivitat; Rodchenko s'hi va defensar a *Novyi lef*.[^novyilef]
 - A les meves notes faig servir «Modernisme» en el sentit de l'art modern (*modernism*), no del Modernisme català. Les dues coses es barregen fàcilment.
 - La fotografia com a document que el museu converteix en obra torna a sortir al Tema 2 (O'Sullivan i Krauss).
 
-## 9. Referències
+## 7. Referències
 
 Baudelaire, C. (1859). Le public moderne et la photographie. A *Salon de 1859*.
 

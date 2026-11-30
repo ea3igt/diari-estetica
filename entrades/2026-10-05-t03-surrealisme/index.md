@@ -102,7 +102,7 @@ Quant a la pregunta que em vaig apuntar a classe, entenc que aquest alliberament
 {: .veu}
 
 
-## 8. Fils oberts
+## 6. Fils oberts
 
 - **Kandinsky**, que vaig marcar amb una estrella: l'artista com a guia espiritual que vol anar més enllà del món visible. Varo no és abstracta, però comparteix aquest projecte.
 - **«S'allibera l'art de la raó. Això no va passar abans?»**: el somni i el fantàstic són molt anteriors al 1924; la novetat del surrealisme és convertir-ho en programa, amb la psicoanàlisi com a base.
@@ -110,7 +110,7 @@ Quant a la pregunta que em vaig apuntar a classe, entenc que aquest alliberament
 - **La influència dels primitius italians** en Varo: la suggereix la classe, però cap font consultada no la documenta.
 - **Moda i surrealisme:** Schiaparelli i Man Ray, a prop de la meva fotografia per a una escola de moda.
 
-## 9. Referències
+## 7. Referències
 
 [^breton]: Breton, A. (1924). *Manifeste du surréalisme*. Éditions du Sagittaire.
 [^puntavui]: Ferrer, J. (2016, 24 d'octubre). Rere les passes de Remedios Varo. *El Punt Avui*.

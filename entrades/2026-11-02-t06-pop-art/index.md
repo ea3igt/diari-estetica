@@ -152,9 +152,9 @@ Obres de la classe. Quan l'autor té drets vigents se'n dona la fitxa i l'enlla�
 
 {% include obra.html autor="Lotte Laserstein" titol="Morning Toilette" any="1930" tecnica="Oli sobre fusta" museu="National Museum of Women in the Arts, Washington" text="La mateixa escena íntima, pintada per una dona als anys trenta: el cos sense idealitzar, ocupat en una tasca quotidiana." enllac="https://nmwa.org/art/collection/morning-toilette/" %}
 
-<!-- Seccions 5 (reflexió personal), 6 (gest visual) i 7 (escrit experimental): pendents. Les escriu Cesc. -->
+<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
 
-## 8. Fils oberts
+## 6. Fils oberts
 
 - **Warhol i la fotografia:** treballat a l'[Annex 8]({{ '/annexos/t06-warhol-fotografia/' | relative_url }}). Queda pendent veure les fotografies cosides del Reina Sofía.
 - **Simulacre i mems:** si el Pop copia signes i no coses, què fa la fotografia quan tot el que fotografiem ja és imatge?
@@ -162,7 +162,7 @@ Obres de la classe. Quan l'autor té drets vigents se'n dona la fitxa i l'enlla�
 - **Alta i baixa cultura:** Arnold contra el Pop, i on queda avui aquesta frontera.
 - **El bany com a tema:** de Brueghel a Lichtenstein, la mirada sobre el cos femení.
 
-## 9. Referències
+## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 6: El Pop Art i la cultura del consum (1950-1960)* [Material de classe]. ERAM, Universitat de Girona.
 [^alloway]: Alloway, L. (1958, febrer). The arts and the mass media. *Architectural Design*. [per verificar: volum i pàgines] Sobre l'atribució del terme: [Lawrence Alloway](https://en.wikipedia.org/wiki/Lawrence_Alloway) (Wikipedia, consulta d'orientació).

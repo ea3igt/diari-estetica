@@ -99,14 +99,12 @@ L'informe del Tema 2 m'ha servit per ubicar-me. Ara, quan penso o raono si un ob
 Pel que fa a la IA, sí que la faria servir en el procés de creació. No hi posaria el límit enlloc: depèn de l'obra.
 {: .veu}
 
-<!-- Seccions 6 i 7 (veu pròpia): pendents de Cesc. Si no n'hi ha, no es publiquen. -->
-
-## 8. Fils oberts
+## 6. Fils oberts
 
 - La intel·ligència artificial: una imatge generada pot formar part d'una obra, però això no diu qui n'és l'autor ni la fa fiable com a document (apartat 9 de l'[Annex 2]({{ '/annexos/t02-que-es-art/' | relative_url }})).
 - Benjamin i l'aura tornen a sortir amb la fotografia: la reproducció fa perdre la presència de l'original, però l'obra arriba a molta més gent.
 
-## 9. Referències
+## 7. Referències
 
 [^danto]: Danto, A. C. (1964). The artworld. *The Journal of Philosophy, 61*(19), 571-584.
 [^dickie]: Dickie, G. (1969). Defining art. *American Philosophical Quarterly, 6*(3), 253-256. També Dickie, G. (1974). *Art and the aesthetic: An institutional analysis*. Cornell University Press.

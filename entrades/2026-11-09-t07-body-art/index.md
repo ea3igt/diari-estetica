@@ -152,9 +152,9 @@ Obres de la classe. Totes tenen drets vigents: se'n dona la fitxa i, quan n'hi h
 
 {% include obra.html autor="Laurie Anderson" titol="O Superman" any="1981" tecnica="Cançó i videoclip" museu="Inclosa a l'àlbum Big Science (1982)" text="Una veu tractada amb vocoder, un gest repetit i una crida a una figura protectora. Tecnologia i cos a parts iguals." %}
 
-<!-- Seccions 5 (reflexió personal), 6 (gest visual) i 7 (escrit experimental): pendents. Les escriu Cesc. -->
+<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
 
-## 8. Fils oberts
+## 6. Fils oberts
 
 - ***Cut Piece* i *On la tela encara vola*:** treballat a l'[Annex 9]({{ '/annexos/t07-cut-piece-tela/' | relative_url }}). El projecte és en curs i les decisions de l'acció s'aniran prenent.
 - ***O Superman* i la música generativa:** quina connexió hi ha entre la peça de Laurie Anderson i la música generativa del meu projecte.
@@ -164,7 +164,7 @@ Obres de la classe. Totes tenen drets vigents: se'n dona la fitxa i, quan n'hi h
 - **Posthumanisme:** Orlan i Stelarc, el cos com a construcció i el cos ampliat per la tecnologia.
 - **El cos i la roba:** del punk a McQueen i Kawakubo, un fil que toca de prop la meva feina a Qstura.
 
-## 9. Referències
+## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 7: El cos com a camp de batalla: performance i body art (1960-1980)* [Material de classe]. ERAM, Universitat de Girona.
 [^wiesbaden]: Landeshauptstadt Wiesbaden. (s. d.). *Fluxus*. Stadtlexikon. [https://www.wiesbaden.de/en/stadtlexikon/stadtlexikon-a-z/fluxus](https://www.wiesbaden.de/en/stadtlexikon/stadtlexikon-a-z/fluxus)

@@ -121,9 +121,9 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Tote
 
 **Una connexió meva: els *Afronauts* de Cristina de Middel.** Als apunts vaig marcar amb una estrella vermella la pregunta de si *The Afronauts* s'inspira en l'afrofuturisme. La resposta és que sí. El punt de partida és real: el 1964, l'any de la independència de Zàmbia, el mestre Edward Makuka Nkoloso va crear una acadèmia espacial pròpia per enviar africans a la Lluna i a Mart. De Middel, fotògrafa d'Alacant que venia del fotoperiodisme, va reconstruir-ne la història el 2012 amb fotografies escenificades, en un llibre autoeditat que va ser finalista del premi Deutsche Börse.[^middel] En una entrevista a *The Guardian* el 2014, ella mateixa citava entre les seves influències el cinema de ciència-ficció dels anys seixanta, l'afrofuturisme i Tintín, a més de Duane Michals i Diane Arbus.[^guardian] A la seva declaració d'artista, però, posa l'accent en una altra cosa: diu que el que li interessa és qüestionar el que acceptem com a real en una fotografia documental, i que la sèrie acaba documentant més les expectatives occidentals sobre què pot aconseguir l'Àfrica que no pas el que va passar.[^middel2] Hi ha crítics que la llegeixen en clau de retrofuturisme africà, un futur imaginat en el passat,[^retro] i el 2015 es va exposar a Syracuse dins un programa dedicat a l'afrofuturisme, *Celestial Navigation: a year into the afro future*.[^syr] Per tant, l'afrofuturisme és una influència declarada i compartida (l'espai, l'Àfrica, el futur), però el tema central de la sèrie és la veritat de la fotografia. I la pregunta d'aquest tema s'hi aplica de ple: qui explica la història de qui?
 
-<!-- Seccions 5 (reflexió personal), 6 (gest visual) i 7 (escrit experimental): pendents. Les escriu Cesc. -->
+<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
 
-## 8. Fils oberts
+## 6. Fils oberts
 
 - **Virgil Abloh i l'afrofuturisme:** treballat a l'[Annex 12]({{ '/annexos/t10-abloh-afrofuturisme/' | relative_url }}).
 - ***The Afronauts* i la fotografia escenificada:** una fotògrafa europea que explica una història africana. Té a veure amb la fotografia escenificada que faig a *Als que es queden*.
@@ -132,7 +132,7 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Tote
 - **El mural com a obra col·lectiva:** Judith F. Baca fa obres amb el barri, no sobre el barri.
 - **Lligam amb el Tema 9:** Kehinde Wiley, que substitueix Napoleó per un jove negre, és apropiació i també política d'identitat.
 
-## 9. Referències
+## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 10: Polítiques d'identitat i multiculturalisme (1980-2000)* [Material de classe]. ERAM, Universitat de Girona.
 [^hooks]: Encyclopaedia Britannica. (s. d.). *bell hooks*. [https://www.britannica.com/biography/bell-hooks](https://www.britannica.com/biography/bell-hooks). National Museum of African American History and Culture. (s. d.). *bell hooks*. [https://nmaahc.si.edu/explore/stories/bell-hooks](https://nmaahc.si.edu/explore/stories/bell-hooks)

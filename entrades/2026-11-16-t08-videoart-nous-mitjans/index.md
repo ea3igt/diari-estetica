@@ -179,9 +179,9 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Tote
 
 {% include obra.html autor="Eduardo Kac" titol="GFP Bunny" any="2000" tecnica="Art transgènic: conilla fluorescent (Alba), debat públic i integració social" museu="Presentada a Avinyó (França)" text="L'obra no és només l'animal, sinó també la discussió que va provocar. El cos com a material que es pot modificar." %}
 
-<!-- Seccions 5 (reflexió personal), 6 (gest visual) i 7 (escrit experimental): pendents. Les escriu Cesc. -->
+<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
 
-## 8. Fils oberts
+## 6. Fils oberts
 
 - **Tecnologies que responen:** treballat a l'[Annex 10]({{ '/annexos/t08-tecnologies-que-responen/' | relative_url }}). La peça de música generativa de l'exposició és en curs i les decisions s'aniran prenent.
 - **Bill Viola i el temps lent:** el vaig subratllar en vermell. La càmera lenta i l'aigua de Viola tenen a veure amb la manera com fotografio el moviment de la ballarina a *On la tela encara vola*.
@@ -191,7 +191,7 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Tote
 - **El poble global, seixanta anys després:** McLuhan ho veia amb esperança; la llista de riscos de la presentació s'assembla molt a les xarxes d'avui.
 - **L'espectador actiu:** del passadís de Nauman a la música generativa que respon al públic del meu projecte.
 
-## 9. Referències
+## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 8: Videoart i nous mitjans (1960-1990)* [Material de classe]. ERAM, Universitat de Girona.
 [^paik1965]: ZKM | Center for Art and Media Karlsruhe. (s. d.). *Nam June Paik: A Painting Which Exists 2x1 Seconds In a Hour (1965)*. [https://zkm.de/en/node/69284](https://zkm.de/en/node/69284). Sobre els dubtes de l'equip: Sherman, T. (2008). *The premature birth of video art*. Video History Project. [Enllaç](https://www.videohistoryproject.org/sites/default/files/history/pdf/ShermanThePrematureBirthofVideoArt_2561.pdf)

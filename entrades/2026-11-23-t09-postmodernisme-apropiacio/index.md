@@ -136,9 +136,9 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Exce
 
 **Una connexió meva: la mort de l'autor i *The Designer Is Dead*.** Als apunts vaig marcar amb fletxes vermelles que la mort de l'autor de Barthes no és el mateix que la «mort del dissenyador» de Miguel Adrover. *The Designer Is Dead* és el títol del documental de Gonzalo Hergueta sobre Adrover (2025), produït per Little Spain. Es va estrenar l'agost de 2025 a l'Atlàntida Mallorca Film Fest i va arribar a les sales el 10 d'abril de 2026. El títol neix d'una frase del mateix dissenyador.[^adrover] Adrover, mallorquí, va triomfar a Nova York el 2000 amb col·leccions fetes d'apropiacions: un trenc de Burberry girat del revés, una bossa de Louis Vuitton convertida en minifaldilla, l'abric del matalàs de Quentin Crisp.[^adrover2] La diferència: Barthes parla d'on rau el significat d'una obra (passa del creador al lector), mentre que Adrover parla d'una persona que deixa enrere el paper de dissenyador dins el sistema de la moda.
 
-<!-- Seccions 5 (reflexió personal), 6 (gest visual) i 7 (escrit experimental): pendents. Les escriu Cesc. -->
+<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
 
-## 8. Fils oberts
+## 6. Fils oberts
 
 - **La mort de l'autor en fotografia:** Levine refotografiant Evans planteja de ple una pregunta que em toca: qui és l'autor d'una fotografia, qui prem el disparador o qui decideix què significa?
 - **Barthes, Margiela i Adrover:** treballat a l'[Annex 11]({{ '/annexos/t09-qui-signa-obra/' | relative_url }}). Queda pendent veure els dos documentals.
@@ -147,7 +147,7 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Exce
 - **Saturació d'imatges:** «les imatges circulen més ràpid que les idees» descriu millor el 2026 que els vuitanta.
 - **Pastitx i música:** DJ Shadow, el *sampling* i Rosalía. On s'acaba l'homenatge i comença el pastitx? (Curiositat: el 2025 Adrover va rebutjar públicament una col·laboració amb Rosalía.[^rosalia])
 
-## 9. Referències
+## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 9: Postmodernisme i apropiació (1980-1990)* [Material de classe]. ERAM, Universitat de Girona.
 [^lyotard]: Lyotard, J.-F. (1979). *La condition postmoderne: Rapport sur le savoir*. Les Éditions de Minuit.

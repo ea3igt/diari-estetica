@@ -22,7 +22,7 @@ Les entrades segueixen sempre la mateixa estructura, perquè es puguin comparar 
 | Apunts de la llibreta | Fotografies de les pàgines originals, publicades a cada entrada | Jo, a classe |
 | Resum de la classe | Els meus apunts, completats amb la presentació de la professora (que no es publica; el nom de cada tema enllaça al Moodle) | Redactat amb ajuda d'IA, revisat per mi |
 | Dades de les obres (autor, data, tècnica, col·lecció) i cites | Webs de museus, catàlegs, textos originals i articles acadèmics | Verificades una per una; el que no he pogut comprovar porta la marca [per verificar] |
-| Reflexió personal i escrit experimental | La meva experiència i la meva pràctica fotogràfica | Jo |
+| Reflexió personal | La meva experiència i la meva pràctica fotogràfica | Jo |
 | Annexos | Una pregunta meva sobre un fil de la classe | Recerca i redacció amb ajuda d'IA; la pregunta, la tria i la validació són meves |
 
 ## Com he fet servir la IA
@@ -31,7 +31,7 @@ He treballat sobretot amb Claude (Anthropic). En alguns informes també he fet s
 
 **Què ha fet la IA:** transcriure els apunts, proposar fils a partir de les marques que faig al marge, buscar i verificar fonts, donar format APA a les referències, estructurar les entrades, revisar l'ortografia i generar les pàgines web.
 
-**Què he fet jo:** triar els fils i les preguntes, decidir què penso de cada tema, validar tot el que es publica i escriure la reflexió personal i l'escrit experimental.
+**Què he fet jo:** triar els fils i les preguntes, decidir què penso de cada tema, validar tot el que es publica i escriure la reflexió personal.
 
 Cada sessió de treball amb IA queda anotada el mateix dia en un registre privat: data, eina, què he demanat, què n'he aprofitat i què he fet jo. Cada entrada i cada annex acaben amb una línia que resumeix l'ús d'IA d'aquella pàgina.
 
