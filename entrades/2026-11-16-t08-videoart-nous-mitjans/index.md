@@ -127,14 +127,14 @@ La presentació ho resumeix amb tres artistes que marquen tres fases de l'art te
 
 ### Música: el naixement del videoclip
 
-El videoclip esdevé format artístic als anys vuitanta. La imatge de la presentació és el logotip de **MTV**, el canal que va començar a emetre l'1 d'agost de 1981 amb *Video Killed the Radio Star* de The Buggles.[^mtv] Molts artistes treballen directament amb músics electrònics o experimentals: visuals en directe als concerts (proto-VJ), instal·lacions audiovisuals immersives i vídeo generatiu que respon al so. Apareixen estètiques pròpies: el *glitch*, l'error digital com a forma expressiva (més endavant, Rosa Menkman); la composició en *loops*, propera a la música ambient; i la correspondència entre *feedback* sonor i visual, imatge i so com a ecos d'un mateix circuit.
+El videoclip esdevé format artístic als anys vuitanta. La imatge de la presentació és el logotip de **MTV**, el canal que va començar a emetre l'1 d'agost de 1981 amb *Video Killed the Radio Star* de The Buggles.[^mtv] Molts artistes treballen directament amb músics electrònics o experimentals: visuals en directe als concerts (proto-VJ), instal·lacions audiovisuals immersives i vídeo generatiu que respon al so. Apareixen estètiques pròpies: el *glitch*, l'error digital com a forma expressiva (més endavant, Rosa Menkman); la composició en *loops*, propera a la música ambient; i la correspondència entre *feedback* sonor i visual, imatge i so com a ecos d'un mateix circuit. A la sessió del 23 de novembre, per tancar aquest apartat, vam veure un videoclip de Massive Attack.
 
-### A la presentació però no als apunts: arquitectura i moda
+### Arquitectura i moda
 
-La classe no va arribar a aquestes diapositives; en deixo un resum.
+Aquestes diapositives les vam fer a l'inici de la classe del 23 de novembre. Els apunts són a la primera pàgina de l'[entrada del Tema 9]({{ '/entrades/2026-11-23-t09-postmodernisme-apropiacio/' | relative_url }}). La idea que hi vaig anotar: el media art fa passar l'obra **de l'objecte al procés**, i Rogers i Foster **integren estètica i tecnologia**.
 
 - **Arquitectura high-tech (anys 70-90).** Richard Rogers i Norman Foster mostren les estructures, els cables, els tubs i les instal·lacions, amb façanes que recorden màquines. A la presentació hi ha l'edifici Lloyd's de Londres (Rogers) i el Sainsbury Centre de Norwich (Foster). Aquesta visibilitat del sistema connecta amb la fascinació del videoart pels circuits.
-- **Arquitectura interactiva i cinètica.** Espais que reaccionen al moviment, façanes que canvien amb la llum o amb dades, col·laboració entre arquitectes, artistes digitals i enginyers: Mark Fisher (dissenyador d'escenaris de concerts, com el de la gira 360° de U2) i Toyo Ito (la Torre dels Vents de Yokohama, 1986).
+- **Arquitectura interactiva i cinètica.** Espais que reaccionen a estímuls (moviment, so...); també escenografies i escenaris. Façanes que canvien amb la llum o amb dades, col·laboració entre arquitectes, artistes digitals i enginyers: Mark Fisher (dissenyador d'escenaris de concerts, com el de la gira 360° de U2) i Toyo Ito (la Torre dels Vents de Yokohama, 1986).
 - **Instal·lacions immersives com a arquitectura temporal.** Sales fosques, pantalles que defineixen el recorregut, projeccions que envolten l'espectador: Bill Viola i Olafur Eliasson fan espais mig art, mig arquitectura (a la presentació, la sala de concerts Harpa de Reykjavík, amb la façana d'Eliasson).
 - **Moda (anys 80-90).** El vídeo i la imatge electrònica canvien la manera de percebre el cos: transformacions visuals, pantalles i projeccions a les desfilades, identitat fragmentada i postinternet.
 
