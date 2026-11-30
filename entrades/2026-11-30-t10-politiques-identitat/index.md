@@ -125,7 +125,7 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Tote
 
 ## 8. Fils oberts
 
-- **Virgil Abloh i l'afrofuturisme:** treballat a l'[Annex 12]({{ '/annexos/t10-abloh-afrofuturisme/' | relative_url }}). Queden pendents de verificar dues fonts (Van Beirendonck i la crítica a l'ús comercial de l'afrofuturisme).
+- **Virgil Abloh i l'afrofuturisme:** treballat a l'[Annex 12]({{ '/annexos/t10-abloh-afrofuturisme/' | relative_url }}).
 - ***The Afronauts* i la fotografia escenificada:** una fotògrafa europea que explica una història africana. Té a veure amb la fotografia escenificada que faig a *Als que es queden*.
 - **Qui fotografia qui:** bell hooks i la crítica a la representació, aplicades a la fotografia social que faig amb la Creu Roja. Com es mostra algú sense parlar per ell?
 - **Les xifres de les Guerrilla Girls avui:** el cartell és al MACBA. Quantes dones hi ha a les col·leccions dels museus catalans?

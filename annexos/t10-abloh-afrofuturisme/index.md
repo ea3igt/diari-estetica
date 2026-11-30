@@ -11,7 +11,7 @@ us_ia: "Informe d'estudi elaborat amb ajuda d'IA (Claude) a partir de la present
 * Índex
 {:toc}
 
-Aquest annex reprodueix el meu informe d'estudi del Tema 10 (versió 1, 30 de novembre de 2026), fet a partir de la presentació que vaig fer a classe. L'entrada de la classe és [Qui té dret a explicar-se]({{ '/entrades/2026-11-30-t10-politiques-identitat/' | relative_url }}).
+Aquest annex reprodueix el meu informe d'estudi del Tema 10 (versió 1.1, 30 de novembre de 2026), fet a partir de la presentació que vaig fer a classe. L'entrada de la classe és [Qui té dret a explicar-se]({{ '/entrades/2026-11-30-t10-politiques-identitat/' | relative_url }}).
 {: .annex-avis}
 
 A la classe del 30 de novembre vam veure que l'afrofuturisme combina ciència-ficció, tecnologia, cultura negra, memòria històrica i especulació futurista, i que es fa una pregunta de fons: quin lloc té la identitat negra en els relats del futur, si ha estat sistemàticament esborrada del passat [1]. A la mateixa classe vaig presentar un treball sobre Virgil Abloh (1980-2021), el dissenyador estatunidenc d'origen ghanès que va dirigir la línia d'home de Louis Vuitton [1a]. Aquest informe recull aquella presentació. La pregunta és si l'obra d'Abloh es pot llegir com a afrofuturista. La resposta que proposo és que Abloh no va fer l'afrofuturisme de les naus i els planetes, però en va compartir el projecte de fons, i ho va fer des del centre del luxe europeu.
@@ -114,7 +114,7 @@ Un teixit de Ghana, el país dels pares d'Abloh, fet sobretot pels pobles asante
 
 La col·lecció, titulada *Ebonics / Snake Oil / The Black Box / Mirror, Mirror*, es va presentar el 21 de gener de 2021 amb un film, *Peculiar Contrast, Perfect Light*, dirigit per l'artista Wu Tsang i rodat entre els Alps suïssos i el Tennis Club de París, amb Saul Williams, yasiin bey i Kai-Isaiah Jamal [6], [9]. El punt de partida és l'assaig de James Baldwin *Stranger in the Village* («Un estrany al poble», 1953), sobre la seva experiència com a visitant negre en un poble suís [6].
 
-L'obra no resol el conflicte: el posa a la vista. Qui mira i qui és mirat en una passarel·la de París? Altres fonts parlen també d'un kente reinterpretat com a tartà escocès en un altre conjunt de la col·lecció. [Per verificar: a *Vogue*, Abloh hauria parlat d'una fotografia de la seva àvia vestida amb kente; no he pogut consultar l'article.]
+L'obra no resol el conflicte: el posa a la vista. Qui mira i qui és mirat en una passarel·la de París? La col·lecció inclou també teixits de quadres que fan de pont entre el tartà escocès i el kente que portava el pare d'Abloh, i estampats basats en les teles wax que preferia la seva mare [19]. [Per verificar: a *Vogue*, Abloh hauria parlat d'una fotografia de la seva àvia vestida amb kente; no he pogut consultar l'article.]
 {: .objeccio}
 
 ### Obra 3. Una col·lecció amb nom de música (juny de 2021)
@@ -138,10 +138,10 @@ La relació d'Abloh amb l'afrofuturisme es veu en l'ús que fa del passat.
 
 ### Tensions
 
-**Emancipar des del luxe.** Pot ser crític un discurs que també ven bosses de Louis Vuitton, dins de LVMH, el grup de luxe més gran del món? Hi ha recerques sobre l'afrofuturisme que avisen que quan la paraula es fa servir amb finalitats comercials perd força [per verificar la font concreta].
+**Emancipar des del luxe.** Pot ser crític un discurs que també ven bosses de Louis Vuitton, dins de LVMH, el grup de luxe més gran del món? Un episodi concret: el juny de 2020, en plenes protestes per la mort de George Floyd, Abloh va ser molt criticat, sobretot per veus negres, per uns comentaris sobre els saquejos de botigues d'amics seus i per fer pública una donació de 50 dòlars a un fons de fiances per a manifestants detinguts, una xifra que no arribava per comprar gairebé res de les seves marques. L'endemà es va disculpar pels comentaris i va explicar que els 50 dòlars formaven part d'una cadena de donacions entre amics i que en total n'havia donat 20.500 [20]. Sobre l'afrofuturisme en general, també hi ha qui avisa que quan el terme es fa servir amb finalitats comercials o culturalment explotadores perd la seva força. La font que en tinc és un treball de fi de grau d'arquitectura [21]: l'argument és plausible, però el suport acadèmic és feble.
 {: .objeccio}
 
-**Cita o còpia.** El 2020 el dissenyador belga Walter Van Beirendonck el va acusar de copiar-lo; Abloh ho va negar. On és el límit del 3 %? [per verificar la font concreta]
+**Cita o còpia.** L'agost de 2020, el dissenyador belga Walter Van Beirendonck, un dels Sis d'Anvers, va acusar Abloh de copiar-lo a la col·lecció de primavera-estiu 2021, la de *Zoooom with Friends* (obra 1). Comparava un vestit de colors primaris amb un ninot cosit a l'americana amb un disseny seu de 2016, i deia que Abloh no tenia llenguatge ni visió pròpia. Abloh ho va negar: va dir que les acusacions eren completament falses i que s'havia inspirat en una desfilada d'home de Louis Vuitton de 2005 [18]. Segons *WWD*, la polèmica el va portar a preguntar-se qui pot reclamar la propietat d'una peça de roba. Abloh hi va veure un rerefons imperialista, perquè els dissenyadors blancs agafen motius d'altres cultures sense que ningú en parli de plagi, i va respondre amb la col·lecció següent, l'obra 2 [19]. On és el límit del 3 %?
 {: .objeccio}
 
 **Veure o projectar.** Què ens permet veure aquesta lectura afrofuturista? Què correm el risc de projectar sobre Abloh, que no es va definir mai així?
@@ -199,3 +199,11 @@ Quan el kente i el monograma de Louis Vuitton comparteixen un mateix teixit, qui
 **16.** Strait, K. M., i Holman Conwill, K. (Eds.). (2023). *Afrofuturism: A history of Black futures*. Smithsonian Books.
 
 **17.** Surf Ghana. (s. d.). [*Freedom Skatepark*](https://www.surfghana.org/freedom-skatepark).
+
+**18.** Marcus, E. (2020, agost). [Belgian designer accuses Virgil Abloh of copying. Again](https://artdaily.com/news/127380/Belgian-designer-accuses-Virgil-Abloh-of-copying--Again-). *The New York Times*. Republicat a *Artdaily* el 16 d'agost de 2020.
+
+**19.** Diderich, J. (2021, 21 de gener). [Louis Vuitton men's fall 2021](https://ca.style.yahoo.com/louis-vuitton-men-fall-2021-170118041.html). *WWD*.
+
+**20.** Insider. (2020, 2 de juny). [Louis Vuitton artistic director Virgil Abloh is being criticized for flexing a $50 donation to a bail fund](https://news.yahoo.com/louis-vuitton-artistic-director-virgil-215939520.html). Refinery29. (2020, 1 de juny). [Off-White's Virgil Abloh responds to backlash over $50 bail fund donation](https://refinery29.com/en-us/virgil-abloh-50-dollar-bail-fund-donation).
+
+**21.** Roos, E. (2020). [*"Afrofuturist" architecture: The promises and pitfalls of future architectural imaginations*](https://www.colorado.edu/envd/sites/default/files/attached-files/roos_final_thesis_2020.pdf) [Treball de fi de grau amb honors, Program in Environmental Design]. University of Colorado Boulder.
