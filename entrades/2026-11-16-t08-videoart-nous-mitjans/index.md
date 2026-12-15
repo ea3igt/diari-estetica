@@ -179,7 +179,13 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Tote
 
 {% include obra.html autor="Eduardo Kac" titol="GFP Bunny" any="2000" tecnica="Art transgènic: conilla fluorescent (Alba), debat públic i integració social" museu="Presentada a Avinyó (França)" text="L'obra no és només l'animal, sinó també la discussió que va provocar. El cos com a material que es pot modificar." %}
 
-<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
+## 5. Reflexió personal
+
+Fa temps que penso que fotografiar el moviment sembla una contradicció. Una persona que balla fa una cosa pensada per ser vista en moviment, i la fotografia en congela un sol instant. Per això m'interessa Bill Viola: fa un pas intermedi. A *The Raft*, la càmera lenta deixa veure coses que a simple vista se'ns escaparien, com l'aigua que cau damunt d'un grup de persones, però no arriba a congelar el moviment del tot.
+{: .veu}
+
+L'espectacularitat de les seves imatges m'ha agradat i em pot donar idees per més endavant. L'aigua, de fet, ha de ser un dels elements de *On la tela encara vola*.
+{: .veu}
 
 ## 6. Fils oberts
 
