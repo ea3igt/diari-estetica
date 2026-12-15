@@ -16,6 +16,8 @@ Com he fet el diari i com hi he fet servir la IA: [Metodologia]({{ '/metodologia
 
 Els meus projectes i les persones que hi surten: [Projectes i persones]({{ '/projectes/' | relative_url }}).
 
+Textos de referència del diari: [Bibliografia]({{ '/bibliografia/' | relative_url }}).
+
 ## Entrades i informes
 
 Cada sessió de classe és una entrada del diari. Quan un tema m'ha portat a estudiar-lo més a fons, l'informe complet hi apareix al costat com a annex.

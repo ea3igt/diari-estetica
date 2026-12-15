@@ -222,3 +222,6 @@ sup a.footnote { font-family: var(--sans); font-size: .7rem; text-decoration: no
   details.cronologia-fila .cronologia-detall { display: none; }
   a { color: inherit; text-decoration: none; }
 }
+
+/* Bibliografia: sagnat francès APA */
+.bibliografia p { padding-left: 2em; text-indent: -2em; margin: 0 0 0.6em; }
