@@ -190,7 +190,7 @@ L'espectacularitat de les seves imatges m'ha agradat i em pot donar idees per m�
 ## 6. Fils oberts
 
 - **Tecnologies que responen:** treballat a l'[Annex 10]({{ '/annexos/t08-tecnologies-que-responen/' | relative_url }}). La peça de música generativa de l'exposició és en curs i les decisions s'aniran prenent.
-- **Bill Viola i el temps lent:** el vaig subratllar en vermell. La càmera lenta i l'aigua de Viola tenen a veure amb la manera com fotografio el moviment de la ballarina a *On la tela encara vola*.
+- **Fotografiar el moviment:** com mostro la dansa a *On la tela encara vola* si la foto congela un instant?
 - **El *feedback* i l'error com a llenguatge:** una càmera que es mira a si mateixa, un senyal que llisca. Ho conec des de l'enginyeria i la ràdio, on el *feedback* és un problema a evitar. Aquí és una forma d'expressió.
 - **Ellen Sandor i la fotografia expandida:** la fotografia analògica barrejada amb ordinador i holografia. On s'acaba la fotografia?
 - **El camp expandit aplicat a la fotografia:** si l'escultura es defineix per allò que no és, què passa amb la fotografia quan surt del paper i es converteix en instal·lació o projecció?
