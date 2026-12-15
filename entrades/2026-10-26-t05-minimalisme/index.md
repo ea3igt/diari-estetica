@@ -113,7 +113,16 @@ Obres de la classe. Totes tenen drets vigents: se'n dona la fitxa i l'enllaç a 
 
 {% include obra.html autor="Bruce Nauman" titol="The True Artist Helps the World by Revealing Mystic Truths (Window or Wall Sign)" any="1967" tecnica="Neó" museu="Philadelphia Museum of Art" text="Una espiral de neó amb la frase «El veritable artista ajuda el món revelant veritats místiques», en el llenguatge dels rètols comercials. No queda clar si és sincera o irònica, i aquesta ambigüitat és part de l'obra." enllac="https://philamuseum.org/collection/object/31965" %}
 
-<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
+## 5. Reflexió personal
+
+Que «com més simple, més hi posa l'espectador» em sembla evident. Una fotografia molt carregada dona a qui la mira moltes pistes sobre el que busco o el que vull transmetre. Una de simple li deixa més llibertat per imaginar, evocar i construir-se la seva pròpia història o explicació. No ho he comprovat mai amb fotografies meves; de moment és una convicció.
+{: .veu}
+
+Pel que fa al lloc, crec que sí que pot formar part de l'obra. No sempre, però hi ha vegades que l'artista imagina l'obra dins d'un espai concret perquè l'ajuda a transmetre el que vol, i fins i tot la complementa.
+{: .veu}
+
+Amb *On la tela encara vola* no he pensat tant en l'espai com en la disposició: el recorregut i els elements que es trobaria l'espectador en visitar l'exposició. Encara estic molt lluny de tenir-ne el disseny, però hi he donat voltes, i aquestes classes m'han ajudat, com a mínim, a començar a veure que és important.
+{: .veu}
 
 ## 6. Fils oberts
 
