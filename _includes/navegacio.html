@@ -1,0 +1,33 @@
+{% comment %}
+Navegació seqüencial entre entrades i annexos.
+Ordre de lectura: per tema; dins de cada tema, primer l'entrada de classe i després els annexos (per títol, «Annex N · ...»).
+{% endcomment %}
+{%- assign claus = "" -%}
+{%- for p in site.pages -%}
+  {%- if p.tipus == "classe" or p.tipus == "annex" -%}
+    {%- assign t = p.tema | plus: 100 | append: "" -%}
+    {%- if p.tipus == "classe" -%}{%- assign o = "0" -%}{%- else -%}{%- assign o = "1" -%}{%- endif -%}
+    {%- assign n = p.title | remove: "Annex " | split: " " | first | plus: 100 | append: "" -%}
+    {%- if p.tipus == "classe" -%}{%- assign n = "100" -%}{%- endif -%}
+    {%- capture clau -%}{{ t }}{{ o }}{{ n }}¦{{ p.url }}¦{% if p.tipus == "classe" %}Tema {{ p.tema }} · {% endif %}{{ p.title }}{%- endcapture -%}
+    {%- assign claus = claus | append: clau | append: "¤" -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign llista = claus | split: "¤" | sort -%}
+{%- assign actual = -1 -%}
+{%- for item in llista -%}
+  {%- assign parts = item | split: "¦" -%}
+  {%- if parts[1] == page.url -%}{%- assign actual = forloop.index0 -%}{%- endif -%}
+{%- endfor -%}
+{%- if actual >= 0 -%}
+  {%- assign ia = actual | minus: 1 -%}
+  {%- assign is = actual | plus: 1 -%}
+<nav class="navegacio-seq" aria-label="Navegació entre pàgines">
+  {%- if ia >= 0 -%}{%- assign pa = llista[ia] | split: "¦" -%}
+  <a class="nav-anterior" href="{{ pa[1] | relative_url }}"><span>← Anterior</span>{{ pa[2] }}</a>
+  {%- else -%}<span></span>{%- endif -%}
+  {%- if is < llista.size -%}{%- assign ps = llista[is] | split: "¦" -%}
+  <a class="nav-seguent" href="{{ ps[1] | relative_url }}"><span>Següent →</span>{{ ps[2] }}</a>
+  {%- endif -%}
+</nav>
+{%- endif -%}

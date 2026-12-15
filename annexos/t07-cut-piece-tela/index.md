@@ -16,7 +16,7 @@ Aquest annex reprodueix el meu informe d'estudi del Tema 7 (versió 1, 9 de nove
 
 A la classe del 9 de novembre, mirant el vídeo de *Cut Piece* de Yoko Ono, vaig anotar al marge una idea per al meu projecte [*On la tela encara vola*]({{ '/projectes/#on-la-tela' | relative_url }}): «tallar i omplir un tub d'assaig gran» [1a]. Ara la vull concretar com una acció col·laborativa que acompanyaria una exposició fotogràfica del projecte: hi hauria teles a disposició del públic, cada visitant en tallaria un tros, del color i la forma que volgués, i el deixaria dins d'un gran tub rodó i transparent. La imatge que s'aniria formant a dins seria emergent i abstracta, sense cap pauta. A la mateixa sala hi hauria una altra proposta, independent d'aquesta: una gran fotografia amb música generativa que respon a la interacció del públic. Aquest informe busca referents per a l'acció de les teles i en treu opcions de disseny. L'exposició encara no té ni lloc ni data.
 
-Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan una lectura és meva i no de les fonts, ho dic. El que no he pogut comprovar porta la marca [per verificar].
+Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan una lectura és meva i no de les fonts, ho dic. Quan no he pogut comprovar una dada, ho dic.
 {: .annex-avis}
 
 ## 01 · Del gest de Cut Piece al meu
@@ -138,7 +138,7 @@ Referències amb dades bibliogràfiques d'estil APA i numeració interna per fac
 
 **6.** Queensland Art Gallery \| Gallery of Modern Art. (s. d.). *Kusama's Obliteration room*. [https://collection.qagoma.qld.gov.au/node/48886](https://collection.qagoma.qld.gov.au/node/48886)
 
-**7.** *"Untitled" (Portrait of Ross in L.A.)*. (s. d.). A *Wikipedia*. [https://en.wikipedia.org/wiki/%22Untitled%22_(Portrait_of_Ross_in_L.A.)](https://en.wikipedia.org/wiki/%22Untitled%22_(Portrait_of_Ross_in_L.A.)) (consulta d'orientació)
+**7.** *"Untitled" (Portrait of Ross in L.A.)*. (s. d.). A *Wikipedia*. [https://en.wikipedia.org/wiki/%22Untitled%22_(Portrait_of_Ross_in_L.A.)](https://en.wikipedia.org/wiki/%22Untitled%22_%28Portrait_of_Ross_in_L.A.%29) (consulta d'orientació)
 
 **8.** The Museum of Modern Art. (s. d.). *Hélio Oiticica. P16 Parangolé Cape 12 "From Adversity We Live"* (844.2016). [https://www.moma.org/collection/works/205970](https://www.moma.org/collection/works/205970)
 

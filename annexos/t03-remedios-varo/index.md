@@ -122,7 +122,7 @@ El 1958 torna per primera vegada a Europa. Veu la mare a la frontera francesa, p
 
 A Mèxic retroba Leonora Carrington (1917-2011), a qui havia conegut a París, i s’hi afegeix la fotògrafa hongaresa Kati Horna. Viuen a prop, a la colònia Roma, i se les arriba a anomenar «les tres bruixes» pel seu interès per l’ocultisme [2]. Totes tres assisteixen a les trobades de seguidors dels místics Piotr Uspenski i G. I. Gurdjieff, i Varo i Carrington escriuen juntes dues obres de teatre que no es van publicar [2]. Per a un fotògraf, Horna és un nom a retenir: era fotògrafa i formava part del mateix cercle.
 
-Varo mor sobtadament el 8 d’octubre de 1963, d’un atac de cor, als 54 anys. La seva darrera tela acabada és *Naturaleza muerta resucitando* (1963) [2]. Segons l’INBAL, Breton va escriure que el surrealisme reivindicava tota l’obra d’«una bruixa que se’n va anar massa d’hora» [4]. **[cita per verificar a la font original de Breton]**
+Varo mor sobtadament el 8 d’octubre de 1963, d’un atac de cor, als 54 anys. La seva darrera tela acabada és *Naturaleza muerta resucitando* (1963) [2]. Segons l’INBAL, Breton va escriure que el surrealisme reivindicava tota l’obra d’«una bruixa que se’n va anar massa d’hora» [4]. La frase, datada el 1964, també la recull González Madrid a partir de Jaguer [9]. El text original de Breton no l'he pogut consultar.
 
 ## 06 · Un món interior: temes i manera de fer
 
@@ -148,7 +148,7 @@ A Varo l’inconscient i l’atzar no dicten el quadre: hi entren com a material
 
 A les diapositives, la professora col·loca just després de *Bordando el manto terrestre* dues obres molt anteriors: *L’expulsió dels mercaders* de Giotto (1305) i l’*Anunciació* de Fra Angelico (1425-1428) [31]. La comparació suggereix un parentiu en la manera de construir l’espai: arquitectures obertes com un escenari, perspectives senzilles i figures disposades dins una caixa arquitectònica, com les noies que broden dins la torre.
 
-L’*Anunciació* de la diapositiva és la que es conserva al Museo del Prado de Madrid, on és des del segle XVII [32]. Varo es va formar a Madrid entre 1924 i 1930 i va poder conèixer-la, però cap de les fonts consultades no documenta aquesta influència. **[per verificar a Kaplan (1988) o a González Madrid (2013)]**
+L’*Anunciació* de la diapositiva és la que es conserva al Museo del Prado de Madrid, on és des del segle XVII [32]. Varo es va formar a Madrid entre 1924 i 1930 i va poder conèixer-la, però cap de les fonts consultades no documenta aquesta influència.
 
 ### Un pont amb Kandinsky
 
@@ -251,7 +251,7 @@ Aquí hi ha una sorpresa: ni tan sols la nacionalitat legal està clara a les fo
 - Ella mateixa, en un text autobiogràfic, comença: «Nací en España, estudié pintura en la Academia de Bellas Artes de Madrid» [9].
 - Un indici indirecte: per entrar a Mèxic com a refugiada calia ser d’origen espanyol, i hi va entrar el 1941 com a asilada política [27]. Això demostra la nacionalitat d’entrada, però no diu res d’una naturalització posterior.
 
-El pes de les fonts apunta que va morir amb nacionalitat espanyola, però no he trobat cap document primari (passaport, registre de naturalització) que ho tanqui. **[per verificar]**
+El pes de les fonts apunta que va morir amb nacionalitat espanyola, però no he trobat cap document primari (passaport, registre de naturalització) que ho tanqui.
 
 ### Per què se la presenta com a mexicana
 
@@ -294,8 +294,6 @@ Preguntes per a la reflexió personal de l’entrada del diari. No tenen respost
 - Una entrada «fora d’aula»: recórrer la ruta de les dinou plaques d’Anglès i fotografiar-la. Què queda d’ella al poble on va viure cinc anys?
 - L’exili com a pàtria: hi ha cap lloc de la meva vida que senti «meu» sense haver-hi nascut?
 - Giotto, Fra Angelico i Varo: què veig en comú en com construeixen l’espai?
-
-Quan arribi el material de la professora sobre el Tema 3, La versió 3 ja incorpora les diapositives de la professora.
 
 ## Referències i lectures
 
@@ -363,6 +361,6 @@ Els números entre claudàtors del text remeten a aquestes fonts (estil APA 7). 
 
 **31.** Montero, V. (2026). *Tema 3: El surrealisme i l’inconscient (1920-1940)* [Diapositives de classe, 38 pàgines]. Estètica i Teoria de l’Art, ERAM. Material no publicable.
 
-**32.** Wikipedia. (2026). *Annunciation (Fra Angelico, Madrid)*. Font d’orientació. [https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_Madrid)](https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_Madrid))
+**32.** Wikipedia. (2026). *Annunciation (Fra Angelico, Madrid)*. Font d’orientació. [https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_Madrid)](https://en.wikipedia.org/wiki/Annunciation_%28Fra_Angelico,_Madrid%29)
 
 **Material de classe:** apunts propis de la sessió del 5 d’octubre de 2026 (llibreta, p. 79-80) i diapositives de la professora [31].

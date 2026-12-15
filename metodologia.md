@@ -74,7 +74,7 @@ Entre el 22 de setembre i el 15 de desembre de 2026 vaig anotar 80 sessions de t
 
 ## Fonts i imatges
 
-- Les referències segueixen l'estil APA (7a edició). Els llibres, articles, catàlegs i tesis consultats estan recollits a la [Bibliografia]({{ '/bibliografia/' | relative_url }}).
+- Les referències segueixen el format bibliogràfic de l'APA (7a edició). Dins les entrades i els annexos no faig servir la citació autor-data: les referències van numerades per ordre d'aparició (notes a les entrades, números entre claudàtors als annexos). La [Bibliografia]({{ '/bibliografia/' | relative_url }}) general recull els llibres, articles, catàlegs i tesis per ordre alfabètic.
 - Prioritzo la bibliografia de l'assignatura, els textos originals, les webs de museus i els articles acadèmics. La Wikipedia només l'he fet servir per orientar-me, i quan apareix ho indico.
 - Com que la web és pública, només reprodueixo a mida reduïda les obres en domini públic. De la resta en dono la fitxa i, quan n'hi ha, un enllaç a la font.
 - Les fotografies i els esbossos propis porten la indicació corresponent.

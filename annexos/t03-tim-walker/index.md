@@ -5,7 +5,7 @@ subtitol: "Informe d'estudi del Tema 3: la fotografia de moda com a escenari del
 date: 2026-10-17
 tema: 3
 tipus: annex
-us_ia: "Informe d'estudi elaborat amb ajuda d'IA a partir d'un encàrrec i una estructura meus: recerca web amb fonts per a cada dada i marca [NO VERIFICAT] per al que no es va poder confirmar. La versió 1.4 inclou tres rondes de revisió crítica, correccions, addicions i noves fonts verificades per mi. Detall a la metodologia."
+us_ia: "Informe d'estudi elaborat amb ajuda d'IA a partir d'un encàrrec i una estructura meus: recerca web amb fonts per a cada dada i indicació del que no es va poder confirmar. La versió 1.4 inclou tres rondes de revisió crítica, correccions, addicions i noves fonts verificades per mi. Detall a la metodologia."
 ---
 
 * Índex
@@ -16,7 +16,7 @@ Aquest annex reprodueix el meu informe d'estudi del Tema 3 sobre el fotògraf Ti
 
 Tim Walker (1970) és un fotògraf britànic de moda i retrat conegut per les escenografies construïdes a mida, l'escala desproporcionada i un to de conte de fades [2, 5, 7]. Aquest informe recull la seva trajectòria, les obres principals, la manera de treballar, els referents i la recepció crítica, i acaba amb la pregunta que ens interessa al Tema 3: què té a veure tot això amb el surrealisme, i què en pot aprendre la meva pràctica fotogràfica.
 
-Cada dada porta el número de la font entre claudàtors. El que no he pogut confirmar amb una font consultada va marcat com a [NO VERIFICAT]. Quan dues fonts no coincideixen, ho indico. Les obres de Walker tenen drets vigents: se'n dona la fitxa i l'enllaç, no la imatge. Seguint la decisió del 10/10, el calendari Pirelli basat en *Alícia al país de les meravelles* es cita com a obra, però no es desenvolupa la relació d'*Alícia* amb el surrealisme. Les relacions amb el surrealisme es classifiquen amb els tres nivells de l'informe de Freud (secció 01): influència documentada, lectura crítica posterior i analogia proposada.
+Cada dada porta el número de la font entre claudàtors. Quan no he pogut confirmar una dada amb una font consultada, ho dic. Quan dues fonts no coincideixen, ho indico. Les obres de Walker tenen drets vigents: se'n dona la fitxa i l'enllaç, no la imatge. El calendari Pirelli basat en *Alícia al país de les meravelles* es cita com a obra, però en aquest informe no es desenvolupa la relació d'*Alícia* amb el surrealisme. Les relacions amb el surrealisme es classifiquen amb els tres nivells de l'informe de Freud (secció 01): influència documentada, lectura crítica posterior i analogia proposada.
 {: .annex-avis}
 
 ## 01 · Trajectòria i dates clau
@@ -39,16 +39,16 @@ De tornada a Anglaterra, va començar fent retrat i documental per a diaris brit
 | 1994 | Es gradua en fotografia a l'Exeter College of Art | [2] |
 | Anys noranta | Assistent de Richard Avedon a Nova York | [2, 24] |
 | c. 1995 | Primera història de moda per a *Vogue*, als 25 anys (any calculat a partir de l'edat) | [2] |
-| 2006 | Llibre *Tim Walker. Stern Portfolio* (teNeues) [NO VERIFICAT] | [34] |
+| 2006 | Monografia a la col·lecció *Stern Fotografie* (teNeues) | [42] |
 | 2008 | Exposició *Pictures* al Design Museum i llibre *Pictures* (teNeues) | [2, 6] |
 | 2008 | Premi Isabella Blow al creador de moda, British Fashion Council (novembre) | [2] |
 | 2009 | Infinity Award de l'International Center of Photography, Nova York (maig) | [2] |
 | 2010 | Curtmetratge *The Lost Explorer* (20 min), presentat a l'IFFR el 2011 | [9] |
 | 2012-2013 | Exposició *Story Teller* a Somerset House, Londres | [5] |
-| 2012 | Membre honorari de la Royal Photographic Society [NO VERIFICAT] | [34] |
+| 2012 | Membre honorari de la Royal Photographic Society | [43] |
 | 2013 | *Dreamscapes* a The Bowes Museum; reportatge de Tilda Swinton a Las Pozas per a *W* | [20, 23] |
 | 2017 | Exposició a la Villa Noailles, dins el 32è Festival de Hyères | [30, 31] |
-| 2017 | Videoclip *Blissing Me* de Björk, codirigit amb Emma Dalzell [NO VERIFICAT] | [34] |
+| 2017 | Videoclip *Blissing Me* de Björk, codirigit amb Emma Dalzell | [44] |
 | 2018 | Calendari Pirelli 2018 | [8] |
 | 2019 | Llibre *Shoot for the Moon* (Thames & Hudson, disseny d'Irma Boom) | [16, 18] |
 | 2019-2020 | *Wonderful Things* al V&A | [3, 4] |
@@ -63,13 +63,13 @@ La unitat de treball de Walker no és la foto solta, sinó la història: una sè
 
 De Walker no es pot fer una llista d'obres com d'un pintor, perquè quasi tota la seva obra neix com a reportatge de moda. Aquí en recullo set moments que les fonts destaquen i que es poden consultar en línia.
 
-{% include obra.html autor="Tim Walker" titol="Lily Cole and Giant Camera" any="2004" tecnica="Còpia en color sobre paper baritat Harman · V&A, E.1140-2008 [7]" text="Forma part d'una sèrie de sis fotografies per a *Vogue*. El concepte surt d'una il·lustració de moda de Benito de 1924, en què les models semblen sortir de les pàgines d'una revista. La càmera gegant la va construir Simon Costin, director artístic i escenògraf de Walker durant molt de temps, a partir de la Pentax K1000 de 35 mm del fotògraf [7]. La mateixa fitxa recull una etiqueta de 2014 que data una versió a *Vogue Italia*, 2005 [7]." %}
+{% include obra.html autor="Tim Walker" titol="Lily Cole and Giant Camera" any="2004" tecnica="Còpia en color sobre paper baritat Harman · V&A, E.1140-2008 [7]" text="Forma part d'una sèrie de sis fotografies per a <em>Vogue</em>. El concepte surt d'una il·lustració de moda de Benito de 1924, en què les models semblen sortir de les pàgines d'una revista. La càmera gegant la va construir Simon Costin, director artístic i escenògraf de Walker durant molt de temps, a partir de la Pentax K1000 de 35 mm del fotògraf [7]. La mateixa fitxa recull una etiqueta de 2014 que data una versió a <em>Vogue Italia</em>, 2005 [7]." %}
 
 **Els grans decorats (anys 2000).** L'exposició *Story Teller* va mostrar nines gegants i grotesques fetes per a *Vogue Italia* i una rèplica gairebé a mida real d'un avió Spitfire, a més de material de rodatge i instal·lacions [5].
 
 **The Lost Explorer (2010).** Curtmetratge de 20 minuts, escrit i dirigit per Walker a partir d'un relat de Patrick McGrath. Un explorador malalt explica a una nena, Evelyn, històries d'Àfrica que li alimenten la imaginació; la pel·lícula tracta de com ella abandona aquestes fantasies en fer-se gran [9]. Walker mateix va dir que li va costar molt i que no es considera un bon cineasta [11].
 
-{% include obra.html autor="Tim Walker" titol="Stranger than Paradise (Tilda Swinton a Las Pozas)" any="2013" tecnica="Reportatge per a W Magazine, maig de 2013 · Xilitla, Mèxic [20, 21]" text="Fotografiat als jardins que el col·leccionista surrealista Edward James va construir a Xilitla. *W* explica que les imatges s'inspiren en James i el seu cercle, i cita com a fonts Dalí, De Chirico, Remedios Varo i Leonora Carrington [20]. És el cas més directe de relació amb el surrealisme (secció 06)." enllac="https://wmagazine.com/story/tilda-swinton-tim-walker-las-pozas-cover-story" %}
+{% include obra.html autor="Tim Walker" titol="Stranger than Paradise (Tilda Swinton a Las Pozas)" any="2013" tecnica="Reportatge per a W Magazine, maig de 2013 · Xilitla, Mèxic [20, 21]" text="Fotografiat als jardins que el col·leccionista surrealista Edward James va construir a Xilitla. <em>W</em> explica que les imatges s'inspiren en James i el seu cercle, i cita com a fonts Dalí, De Chirico, Remedios Varo i Leonora Carrington [20]. És el cas més directe de relació amb el surrealisme (secció 06)." enllac="https://wmagazine.com/story/tilda-swinton-tim-walker-las-pozas-cover-story" %}
 
 **Calendari Pirelli 2018.** Quaranta-cinquena edició del calendari, basada en *Alícia al país de les meravelles*: 28 fotografies, 18 protagonistes de la moda, el cinema, la música i l'activisme, tots negres, i vestuari d'Edward Enninful. Es va fotografiar a Londres al maig [8]. Walker va dir que no podia explicar *Alícia* «com s'havia fet abans» [8].
 
@@ -97,7 +97,7 @@ A Somerset House, Walker deia que la càmera és «simplement una capsa posada e
 
 Walker diu que només fotografia amb pel·lícula, amb una càmera 6x7 i rodets de dotze exposicions, i que pensa molt cada foto abans de disparar-la [12]. Afegeix que la pel·lícula real i el fet de fotografiar la realitat li imposen «un mur de paràmetres» [12]. Els negatius grans li permeten fer còpies de gran format per a les exposicions [12].
 
-Observació tècnica meva, no treta de cap font: un rodet de 120 dona deu fotogrames en format 6x7 i dotze en format 6x6, de manera que la xifra de l'article o és imprecisa o es refereix a un altre format. Hi ha també un fil de fòrum que diu que el calendari Pirelli 2018 es va fer amb una Pentax 645Z digital, cosa que contradiria el «només pel·lícula». No l'he pogut consultar: [NO VERIFICAT].
+Observació tècnica meva, no treta de cap font: un rodet de 120 dona deu fotogrames en format 6x7 i dotze en format 6x6, de manera que la xifra de l'article o és imprecisa o es refereix a un altre format. Hi ha també un fil de fòrum que diu que el calendari Pirelli 2018 es va fer amb una Pentax 645Z digital, cosa que contradiria el «només pel·lícula». No l'he pogut consultar i no en tinc en compte la dada.
 {: .aplicacio data-label="Una dada que no quadra"}
 
 ### Planificar molt i deixar lloc a l'error
@@ -156,12 +156,12 @@ Dues observacions. La primera: Walker parla de Beaton més pel que expressava qu
 | *Dreamscapes* | The Bowes Museum, Barnard Castle | 25 de maig a 1 de setembre de 2013 | [23] |
 | Exposició al 32è Festival de Hyères | Villa Noailles, Hyères | 2017 | [30, 31] |
 | *Wonderful Things* | V&A, Londres | 21 de setembre de 2019 a març de 2020 | [3, 4, 15] |
-| *Wonderful People* | Michael Hoppen Gallery, Londres | 2019-2020 [NO VERIFICAT] | [34] |
+| *Wonderful People* | Michael Hoppen Gallery, Londres | 25/10/2019-25/1/2020 | [45] |
 | *Wonderful Things* | Chimei Museum, Tainan | 31/7/2021 a 15/5/2022 (la notícia de 2021 anunciava el 6 de febrer) | [41, 32] |
 | *Wonderful Things* | Kunsthal, Rotterdam | Fins al 29 de gener de 2023 | [17] |
 | *Tim Walker's Fairyland: Love and Legends* | National Portrait Gallery, Londres | 9 d'octubre de 2026 a 7 de febrer de 2027 | [24, 25] |
 
-El final de *Wonderful Things* al V&A surt com el 22 de març de 2020 a la pàgina del museu [3] i com el 8 de març a altres textos [4, 15]. Podria ser una pròrroga, però no ho he pogut confirmar [NO VERIFICAT]. Amb el Design Museum passa una cosa semblant: Dezeen parla de «fins al 28 de setembre», i la fitxa del museu, del 7 de setembre [6].
+El final de *Wonderful Things* al V&A surt com el 22 de març de 2020 a la pàgina del museu [3] i com el 8 de març a altres textos [4, 15]. Podria ser una pròrroga, però no ho he pogut confirmar. Amb el Design Museum passa una cosa semblant: Dezeen parla de «fins al 28 de setembre», i la fitxa del museu, del 7 de setembre [6].
 {: .aplicacio data-label="Dates que no coincideixen"}
 
 ### Què diu la crítica
@@ -240,12 +240,12 @@ Provar una sola variable surrealista: un objecte desproporcionat en una escena r
 3. Què perd i què guanya la fotografia de moda quan entra al museu?
 4. L'escapisme que Walker reivindica és el contrari del que buscaven els surrealistes, que volien canviar la vida?
 
-Punts per verificar en una versió posterior: el llibre *Tim Walker. Stern Portfolio* (2006), la membresia de la Royal Photographic Society, el videoclip de Björk i l'exposició de la Michael Hoppen Gallery, que només surten a Wikipedia; el llibre *The Granny Alphabet* (2013), que no he inclòs enlloc del cos de l'informe perquè només l'he vist a Wikipedia; la data de tancament de *Wonderful Things* al V&A; la dada dels rodets de dotze exposicions; la càmera del calendari Pirelli; i els textos originals de Breton [36] i Krauss [35], que fins ara cito a través de l'informe de Freud i no d'una còpia directa.
+Punts que no he pogut confirmar: la data de tancament de *Wonderful Things* al V&A, la dada dels rodets de dotze exposicions i la càmera del calendari Pirelli. Els textos de Breton [36] i Krauss [35] els cito a través de l'informe de Freud, no d'una còpia directa. El llibre de *Stern*, la Royal Photographic Society, el videoclip de Björk i l'exposició de la Michael Hoppen Gallery, que al principi només havia trobat a Wikipedia, els he confirmat després amb les fonts [42]-[45].
 {: .annex-avis}
 
 ## Referències i lectures
 
-Sistema de citació: APA 7; al text, números entre claudàtors. Enllaços consultats el 16 d'octubre de 2026, excepte [37]-[41], consultats el 17 d'octubre de 2026. Wikipedia [34] només s'ha fet servir per orientar-se, i el que només hi surt va marcat [NO VERIFICAT]. Les referències a l'informe de Freud remeten a *Tema 3 - Freud i la imatge v5.1*, que és un treball meu anterior i no es reprodueix aquí.
+Sistema de citació: APA 7; al text, números entre claudàtors. Enllaços consultats el 16 d'octubre de 2026, excepte [37]-[41], consultats el 17 d'octubre de 2026, i [42]-[45], consultats el 15 de desembre de 2026. Wikipedia [34] només s'ha fet servir per orientar-se, i el que només hi surt s'indica. Les referències a l'informe de Freud remeten a l'[Annex 4]({{ '/annexos/t03-freud-imatge/' | relative_url }}) (*Freud i la imatge*).
 {: .annex-avis}
 
 **1.** Montero, V. (2026). *Tema 3: El surrealisme i l'inconscient (1920-1940)* [Diapositives de classe]. ERAM, Universitat de Girona.
@@ -329,3 +329,11 @@ Sistema de citació: APA 7; al text, números entre claudàtors. Enllaços consu
 **40.** *W Magazine*. (2026, 7 d'octubre). [Entrevista a Tim Walker sobre *Fairyland*]. [https://www.wmagazine.com/culture/tim-walker-fairyland-exhibition-photos-interview](https://www.wmagazine.com/culture/tim-walker-fairyland-exhibition-photos-interview)
 
 **41.** Chimei Museum. (s. d.). *Tim Walker: Wonderful Things* [Pàgina d'exposició, 31/7/2021-15/5/2022]. [https://www.chimeimuseum.org/special-exhibition/60d180549c879/60d18461ab428](https://www.chimeimuseum.org/special-exhibition/60d180549c879/60d18461ab428)
+
+**42.** FashionUnited. (2006, març). *Stern ehrt Tim Walker*. [https://fashionunited.de/nachrichten/mode/stern-ehrt-tim-walker/2006031327343](https://fashionunited.de/nachrichten/mode/stern-ehrt-tim-walker/2006031327343)
+
+**43.** The Business of Fashion. (s. d.). *Tim Walker*. [https://www.businessoffashion.com/community/people/tim-walker](https://www.businessoffashion.com/community/people/tim-walker)
+
+**44.** NPR. (2017, 15 de novembre). *In 'Blissing Me' video, Björk addresses her crush*. [https://www.npr.org/sections/allsongs/2017/11/15/564294466/in-blissing-me-video-bj-rk-addresses-her-crush](https://www.npr.org/sections/allsongs/2017/11/15/564294466/in-blissing-me-video-bj-rk-addresses-her-crush)
+
+**45.** Michael Hoppen Gallery. (2019). *Tim Walker: Wonderful People* [Nota de premsa, 25 d'octubre de 2019 - 25 de gener de 2020]. [https://www.michaelhoppengallery.com/exhibitions/196](https://www.michaelhoppengallery.com/exhibitions/196)

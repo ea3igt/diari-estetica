@@ -295,7 +295,7 @@ El Timeline ho resumeix en *lògica onírica i imatges del subconscient*. Hi ha 
 
 {% include obra.html autor="Frida Kahlo" titol="Henry Ford Hospital" any="1932" text="Museo Dolores Olmedo, Ciutat de Mèxic. Kahlo es pinta en un llit d'hospital de Detroit després d'un avortament, envoltada d'objectes simbòlics lligats amb fils vermells. Breton la va reivindicar com a surrealista, però ella ho rebutjava: deia que no pintava somnis sinó la seva pròpia realitat." %}
 
-{% include obra.html autor="Maruja Mallo" titol="Naturaleza viva" any="1943" text="De la sèrie <em>Naturalezas vivas</em>, pintada a l'exili de Buenos Aires (Mallo hi va arribar el 1937, fugint de la Guerra Civil). Petxines, coralls i estrelles de mar composats amb una simetria gairebé matemàtica. Mallo va formar part de la Generació del 27, i Breton li va comprar l'obra <em>Espantapájaros</em> a París el 1932." enllac="https://www.wikiart.org/en/maruja-mallo/naturaleza-viva-1943" %}
+{% include obra.html autor="Maruja Mallo" titol="Naturaleza viva" any="1943" text="De la sèrie <em>Naturalezas vivas</em>, pintada a l'exili de Buenos Aires (Mallo hi va arribar el 1937, fugint de la Guerra Civil). Petxines, coralls i estrelles de mar compostos amb una simetria gairebé matemàtica. Mallo va formar part de la Generació del 27, i Breton li va comprar l'obra <em>Espantapájaros</em> a París el 1932." enllac="https://www.wikiart.org/en/maruja-mallo/naturaleza-viva-1943" %}
 
 {% include obra.html autor="René Magritte" titol="Golconda" any="1953" text="The Menil Collection, Houston. Homes idèntics amb barret de bombí &quot;ploguent&quot; (o suspesos) davant d'unes cases. Sàtira de l'uniformitat burgesa, pintada amb una calma inquietant." %}
 
@@ -397,7 +397,7 @@ Segons el Timeline: *simplicitat i abstracció geomètrica*.
 
 {% include obra.html autor="Ellsworth Kelly" titol="Red White" any="1962" text="San Francisco Museum of Modern Art (SFMOMA). Oli sobre tela, 212,1 × 170,2 cm. Un camp vermell intens envoltat de blanc. Kelly partia de formes vistes al món real (una ombra, una fulla, un arc) i les reduïa a una sola silueta de color pla amb vora neta. És el <em>hard-edge</em> per excel·lència." enllac="https://www.sfmoma.org/artwork/66.3/" %}
 
-{% include obra.html autor="Agnes Martin" titol="Sense títol" any="1965" text=". Aquarel·la, tinta i guaix sobre paper. Una graella dibuixada a mà sobre un camp blau. Martin es considerava més propera als expressionistes abstractes que als minimalistes: les seves retícules volen transmetre calma i innocència, no fredor industrial." %}
+{% include obra.html autor="Agnes Martin" titol="Sense títol" any="1965" text="Aquarel·la, tinta i guaix sobre paper. Una graella dibuixada a mà sobre un camp blau. Martin es considerava més propera als expressionistes abstractes que als minimalistes: les seves retícules volen transmetre calma i innocència, no fredor industrial." %}
 
 ### I la fotografia?
 
@@ -430,7 +430,7 @@ Segons el Timeline: *experimentació, crítica cultural, ironia, paròdia i mitj
 
 {% include obra.html autor="James Francis Gill" titol="Marilyn in the Sky" any="1999" text="El 2012 se'n va fer una edició en serigrafia de 80 exemplars, dins la sèrie <em>The Return of James Francis Gill</em>. Gill (Tahoka, Texas, 1934) és un pintor pop nord-americà menys conegut que Warhol però igual de primerenc: el 1962 va pintar el tríptic Marilyn, que va ingressar al MoMA el 1963 com a donació; el museu ja havia incorporat Gold Marilyn Monroe de Warhol el 1962. Aquí descompon Marilyn en franges verticals de color pop. Una icona dels anys 60 reciclada pel mateix artista gairebé quaranta anys després, i reeditada encara més tard: la imatge de Marilyn s'ha reproduït tant que funciona com un signe independent de la persona." %}
 
-{% include obra.html autor="Metis Atash" titol="Elefant amb el patró de Mondrian" any="s. d." text="Atash és una escultora alemanya que treballa amb fibra de vidre i resina recobertes de milers de cristalls Swarovski. Barreja estètica pop i filosofia oriental (budes, elefants, matrioixques) i sovint fa homenatges a artistes com Mondrian. La retícula de línies negres i colors primaris que Mondrian va concebre com una recerca espiritual i utòpica (anys 1920) aquí recobreix una figura brillant. És un bon exemple de com la cultura de consum converteix l'avantguarda en motiu decoratiu. El fenomen ja era visible el 1965 amb el vestit Mondrian d'Yves Saint Laurent." %}
+{% include obra.html autor="Metis Atash" titol="Elefant amb el patró de Mondrian" any="s. d" text="Atash és una escultora alemanya que treballa amb fibra de vidre i resina recobertes de milers de cristalls Swarovski. Barreja estètica pop i filosofia oriental (budes, elefants, matrioixques) i sovint fa homenatges a artistes com Mondrian. La retícula de línies negres i colors primaris que Mondrian va concebre com una recerca espiritual i utòpica (anys 1920) aquí recobreix una figura brillant. És un bon exemple de com la cultura de consum converteix l'avantguarda en motiu decoratiu. El fenomen ja era visible el 1965 amb el vestit Mondrian d'Yves Saint Laurent." %}
 
 {% include obra.html autor="Damien Hirst" titol="La impossibilitat física de la mort en la ment d'algú viu" any="1991" text="Un tauró tigre real en una vitrina de formaldehid. El va finançar el col·leccionista Charles Saatchi i es va exposar el 1992 a la Saatchi Gallery, dins la mostra dels <em>Young British Artists</em>. El tauró original es va degradar i es va substituir el 2006. Espectacle, mort i mercat en una sola obra." %}
 
@@ -458,7 +458,7 @@ Si mirem els dos segles sencers, els canvis d'etapa es poden explicar amb cinc g
 
 ### Un pèndol constant
 
-L'història del Timeline també es pot llegir com un pèndol entre dues actituds. Alguns moviments reaccionen contra propostes precedents, mentre que d'altres conviuen o comparteixen interessos:
+La història del Timeline també es pot llegir com un pèndol entre dues actituds. Alguns moviments reaccionen contra propostes precedents, mentre que d'altres conviuen o comparteixen interessos:
 
 | **Reacció**              | **Contra què**                            | **A favor de què**               |
 |--------------------------|-------------------------------------------|----------------------------------|

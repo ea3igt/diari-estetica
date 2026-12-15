@@ -225,3 +225,16 @@ sup a.footnote { font-family: var(--sans); font-size: .7rem; text-decoration: no
 
 /* Bibliografia: sagnat francès APA */
 .bibliografia p { padding-left: 2em; text-indent: -2em; margin: 0 0 0.6em; }
+
+/* Menú del lloc */
+.menu-lloc { margin-left: auto; display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
+.menu-lloc a { color: var(--ink-soft); text-decoration: none; }
+.menu-lloc a:hover { color: var(--accent); text-decoration: underline; }
+
+/* Navegació anterior / següent */
+.navegacio-seq { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-family: var(--sans); font-size: .8rem; }
+.navegacio-seq a { display: flex; flex-direction: column; max-width: 48%; text-decoration: none; color: var(--ink); line-height: 1.35; }
+.navegacio-seq a span { color: var(--accent); font-weight: 600; font-size: .72rem; letter-spacing: .05em; text-transform: uppercase; margin-bottom: .2rem; }
+.navegacio-seq a:hover { color: var(--accent); }
+.navegacio-seq .nav-seguent { margin-left: auto; text-align: right; }
+@media print { .menu-lloc, .navegacio-seq { display: none; } }

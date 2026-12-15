@@ -5,7 +5,7 @@ subtitol: "Informe d'estudi del Tema 5: la fotografia davant l'espai on es mostr
 date: 2026-10-30
 tema: 5
 tipus: annex
-us_ia: "Informe d'estudi elaborat amb ajuda d'IA (Claude) a partir de la meva tria de fils: recerca web amb fonts per a cada dada, punts no comprovats marcats [per verificar] i propostes per als meus projectes, validades per mi. Indica a les referències si una font s'ha consultat directament o a través d'una altra. Detall a la metodologia."
+us_ia: "Informe d'estudi elaborat amb ajuda d'IA (Claude) a partir de la meva tria de fils: recerca web amb fonts per a cada dada, punts no comprovats indicats i propostes per als meus projectes, validades per mi. Indica a les referències si una font s'ha consultat directament o a través d'una altra. Detall a la metodologia."
 ---
 
 * Índex
@@ -16,7 +16,7 @@ Aquest annex reprodueix el meu informe d'estudi del Tema 5 (versió 1, 30 d'octu
 
 A la classe del 26 d'octubre, la professora va subratllar sobretot un concepte del minimalisme: l'espai i la percepció, és a dir, la relació entre l'espectador i l'obra tenint en compte l'espai on passa [1a, p. 82]. Quan ho vaig anotar pensava en una cosa concreta: si això val per a una escultura de Morris, què vol dir per a una fotografia? Una fotografia sembla el contrari d'un objecte minimalista: és plana, es mira des de davant i porta l'espai «a dins». Però també és un objecte que es penja en una sala, a una alçada, amb una mida i al costat d'altres. Aquest informe segueix dos camins. El principal és **l'espai on es mostra la fotografia**. El segon és **com fotografiar un cos o una obra que depenen del lloc**, que m'interessa per a *On la tela encara vola*.
 
-Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan una relació entre un referent i la meva pràctica és una proposta meva i no una influència documentada, ho dic. Les obres comentades tenen drets vigents: se'n dona la fitxa i l'enllaç a la font, no la imatge. El que no he pogut comprovar porta la marca [per verificar].
+Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan una relació entre un referent i la meva pràctica és una proposta meva i no una influència documentada, ho dic. Les obres comentades tenen drets vigents: se'n dona la fitxa i l'enllaç a la font, no la imatge. Quan no he pogut comprovar una dada, ho dic.
 {: .annex-avis}
 
 ## 01 · La pregunta i els dos camins
@@ -129,7 +129,7 @@ Per a un fotògraf això dona una pista honesta: no cal pretendre que la foto «
 
 ### Un cas proper: el Pavelló de Barcelona
 
-El Pavelló, de Mies van der Rohe i Lilly Reich, es va fer per a l'Exposició Internacional de 1929 i es va desmuntar el 1930 [13, 14]. La reconstrucció es va començar el 1983 i es va inaugurar el 2 de juny de 1986, cinquanta-sis anys després [13, 14]. Durant tot aquest temps, un edifici pensat per ser recorregut va continuar sent una referència clau de l'arquitectura del segle XX [14]. Que això passés sobretot a través de les fotografies i els plànols de 1929 és una deducció raonable, però no l'he trobat documentada en una font fiable [per verificar].
+El Pavelló, de Mies van der Rohe i Lilly Reich, es va fer per a l'Exposició Internacional de 1929 i es va desmuntar el 1930 [13, 14]. La reconstrucció es va començar el 1983 i es va inaugurar el 2 de juny de 1986, cinquanta-sis anys després [13, 14]. Durant tot aquest temps, un edifici pensat per ser recorregut va continuar sent una referència clau de l'arquitectura del segle XX [14]. Que això passés sobretot a través de les fotografies i els plànols de 1929 és una deducció meva, que no he trobat documentada en cap font fiable.
 
 El 2014, el fotògraf Jordi Bernadó hi va fer una intervenció titulada *Segona reconstrucció*: va treure les portes de vidre i les va deixar fora de l'edifici [15]. Segons la crònica, Bernadó defensava que Mies havia concebut el pavelló sense portes i que n'havia fet fer fotografies sense elles [15]. Aquest punt és la interpretació de Bernadó, no un fet comprovat. El que és interessant és el gest: un fotògraf que no fa una foto, sinó que modifica l'espai per recuperar una mirada.
 
@@ -141,7 +141,7 @@ Una sortida «fora d'aula» amb dues sèries. La primera, la foto canònica: fro
 La dansa dels anys seixanta va fer amb el cos el mateix que el minimalisme amb l'objecte, i algú va haver de fotografiar-la.
 {: .en-una-frase}
 
-Aquesta secció connecta el fil 1 amb *On la tela encara vola*. El minimalisme no es va limitar a l'escultura. Yvonne Rainer, coreògrafa del cercle de la Judson Dance Theater [per verificar el vincle concret], va escriure «A Quasi Survey of Some "Minimalist" Tendencies in the Quantitatively Minimal Dance Activity Midst the Plethora, or an Analysis of *Trio A*», recollit el 1968 a l'antologia de Gregory Battcock *Minimal Art*, al costat de les «Notes on Sculpture» de Morris [2]. El text compara punt per punt el que el minimalisme eliminava de l'escultura i el que ella eliminava de la dansa [2, 16a]. *Trio A* (1966) és la peça on ho va posar en pràctica.
+Aquesta secció connecta el fil 1 amb *On la tela encara vola*. El minimalisme no es va limitar a l'escultura. Yvonne Rainer, coreògrafa del cercle de la Judson Dance Theater, que va cofundar el 1962 [18], va escriure «A Quasi Survey of Some "Minimalist" Tendencies in the Quantitatively Minimal Dance Activity Midst the Plethora, or an Analysis of *Trio A*», recollit el 1968 a l'antologia de Gregory Battcock *Minimal Art*, al costat de les «Notes on Sculpture» de Morris [2]. El text compara punt per punt el que el minimalisme eliminava de l'escultura i el que ella eliminava de la dansa [2, 16a]. *Trio A* (1966) és la peça on ho va posar en pràctica.
 
 ### Babette Mangolte: fotografiar el moviment en l'espai
 
@@ -210,7 +210,7 @@ Referències amb dades bibliogràfiques d'estil APA i numeració interna per fac
 
 **4.** Fried, M. (1967). Art and objecthood. *Artforum*, *5*(10), 12-23. Reimprès a Fried, M. (1998). *Art and objecthood: Essays and reviews* (pp. 148-172). University of Chicago Press. (Original no consultat directament)
 
-**5.** Gough, T. (2016). Theatricality and sincerity. *View. Theories and Practices of Visual Culture*, (15). <https://www.pismowidok.org/en/archive/2016/15-theatricality/theatricality-and-sincerity> [per verificar l'autoria i la data exactes de la pàgina]
+**5.** Gough, T. (2016). Theatricality and sincerity. *View. Theories and Practices of Visual Culture*, (15). <https://www.pismowidok.org/en/archive/2016/15-theatricality/theatricality-and-sincerity>
 
 **6.** O'Doherty, B. (1999). *Inside the white cube: The ideology of the gallery space* (ed. ampliada). University of California Press. (Obra original publicada el 1976 a *Artforum* i el 1986 en llibre). Dades consultades a <https://monoskop.org/log/?p=6738>
 
@@ -237,3 +237,5 @@ Referències amb dades bibliogràfiques d'estil APA i numeració interna per fac
 **16a.** Teak, Uniarts Helsinki. (s. d.). *Rainer 1968/2014* [Glossari d'història de la dansa]. <https://disco.teak.fi/tanssin-historia/glossary/rainer-1968-2014/>
 
 **17.** Hood Museum of Art. (s. d.). *Francesca Woodman. From Space², Providence, Rhode Island*. <https://hoodmuseum.dartmouth.edu/objects/2013.12.2>
+
+**18.** Getty Research Institute. (s. d.). *Finding aid for the Yvonne Rainer papers, 1871-2013* (2006.M.24). [https://www.getty.edu/research/collections/static/pdf/2006.M.24.pdf](https://www.getty.edu/research/collections/static/pdf/2006.M.24.pdf)

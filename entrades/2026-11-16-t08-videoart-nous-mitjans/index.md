@@ -200,7 +200,7 @@ L'espectacularitat de les seves imatges m'ha agradat i em pot donar idees per m�
 ## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 8: Videoart i nous mitjans (1960-1990)* [Material de classe]. ERAM, Universitat de Girona.
-[^paik1965]: ZKM | Center for Art and Media Karlsruhe. (s. d.). *Nam June Paik: A Painting Which Exists 2x1 Seconds In a Hour (1965)*. [https://zkm.de/en/node/69284](https://zkm.de/en/node/69284). Sobre els dubtes de l'equip: Sherman, T. (2008). *The premature birth of video art*. Video History Project. [Enllaç](https://www.videohistoryproject.org/sites/default/files/history/pdf/ShermanThePrematureBirthofVideoArt_2561.pdf)
+[^paik1965]: ZKM \| Center for Art and Media Karlsruhe. (s. d.). *Nam June Paik: A Painting Which Exists 2x1 Seconds In a Hour (1965)*. [https://zkm.de/en/node/69284](https://zkm.de/en/node/69284). Sobre els dubtes de l'equip: Sherman, T. (2008). *The premature birth of video art*. Video History Project. [Enllaç](https://www.videohistoryproject.org/sites/default/files/history/pdf/ShermanThePrematureBirthofVideoArt_2561.pdf)
 [^krauss]: Krauss, R. (1979). Sculpture in the expanded field. *October*, *8*, 30-44. [https://www.jstor.org/stable/778224](https://www.jstor.org/stable/778224)
 [^mcluhan]: McLuhan, M. (1962). *The Gutenberg galaxy: The making of typographic man*. University of Toronto Press. McLuhan, M. (1964). *Understanding media: The extensions of man*. McGraw-Hill.
 [^acconci]: Electronic Arts Intermix. (s. d.). *Vito Acconci: Centers*. [https://www.eai.org/titles/centers](https://www.eai.org/titles/centers)

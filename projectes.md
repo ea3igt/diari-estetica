@@ -16,7 +16,7 @@ Projecte fotogràfic en curs a l'antiga fàbrica Gassol-Monar de Salt, amb la J�
 
 Escola de moda i costura a la Fàbrica Gassol de Salt. Des de l'estiu del 2024 en soc el fotògraf: hi faig fotografia documental, editorial i de moda, i explico la història present de l'escola. *Fils de futur* (annex del T06) és un projecte socio-documental per a Qstura, planificat en tres sèries.
 
-### *La fàbrica de la memòria* · annex del T05 {#fabrica-memoria}
+### *La fàbrica de la memòria* · Annex 7, secció 08 {#fabrica-memoria}
 
 Projecte fotogràfic acabat sobre la memòria d'un espai i d'un temps passat. Aquest treball reflexiona sobre com els espais industrials conserven els rastres humans, com els objectes esdevenen presències simbòliques i com la memòria individual dialoga amb la col·lectiva.
 

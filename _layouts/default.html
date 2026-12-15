@@ -11,6 +11,12 @@
   <header class="capcalera-lloc">
     <a class="nom-lloc" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <span class="subtitol-lloc">{{ site.subtitle }}</span>
+    <nav class="menu-lloc" aria-label="Menú principal">
+      <a href="{{ '/' | relative_url }}">Inici</a>
+      <a href="{{ '/metodologia/' | relative_url }}">Metodologia</a>
+      <a href="{{ '/projectes/' | relative_url }}">Projectes</a>
+      <a href="{{ '/bibliografia/' | relative_url }}">Bibliografia</a>
+    </nav>
   </header>
   <main>
     {{ content }}

@@ -16,7 +16,7 @@ Aquest annex reprodueix el meu informe d'estudi del Tema 9 (versió 1, 30 de nov
 
 A la classe del 23 de novembre, la presentació va definir la «mort de l'autor» de Roland Barthes com la idea que el significat d'una obra ja no depèn del geni individual, sinó del lector, del context i de les imatges preexistents. La il·lustrava amb unes vambes de la línia *Replica* de Maison Margiela [1]. Als apunts hi vaig afegir, amb dues fletxes vermelles, una connexió meva: això no és el mateix que «la mort del dissenyador» de Miguel Adrover [1a]. Aquest informe intenta explicar per què. Hi ha tres «morts» diferents: la de Barthes és una teoria sobre com llegim; la de Margiela, una estratègia per desaparèixer com a persona pública sense deixar de signar; la d'Adrover, una decisió vital i política sobre el paper del dissenyador dins el sistema de la moda.
 
-Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan una lectura és meva i no de les fonts, ho dic. El que no he pogut comprovar porta la marca [per verificar].
+Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan una lectura és meva i no de les fonts, ho dic. Quan no he pogut comprovar una dada, ho dic.
 {: .annex-avis}
 
 ## 01 · Barthes: l'autor com a invent modern
@@ -81,7 +81,7 @@ Adrover no parla de qui dona sentit a l'obra, sinó de deixar el paper que el si
 
 ### De Calonge a Nova York
 
-Miguel Adrover va néixer el desembre de 1965 a Calonge, un poble del municipi de Santanyí, a Mallorca. Va deixar l'escola als dotze anys per treballar a la finca familiar i no va estudiar mai disseny [19], [20]. De jove va passar per Londres, on va conèixer Alexander McQueen, i a principis dels anys noranta es va instal·lar a Nova York [20], [21]. El 1995 va obrir amb el sastre Douglas Hobbs la botiga Horn, a l'East Village, que venia peces del jove McQueen i d'altres dissenyadors experimentals [21]. Una font hi inclou també Margiela [per verificar].
+Miguel Adrover va néixer el desembre de 1965 a Calonge, un poble del municipi de Santanyí, a Mallorca. Va deixar l'escola als dotze anys per treballar a la finca familiar i no va estudiar mai disseny [19], [20]. De jove va passar per Londres, on va conèixer Alexander McQueen, i a principis dels anys noranta es va instal·lar a Nova York [20], [21]. El 1995 va obrir amb el sastre Douglas Hobbs la botiga Horn, a l'East Village, que venia peces del jove McQueen i d'altres dissenyadors experimentals [21].
 
 ### L'apropiació com a crítica
 
@@ -91,7 +91,7 @@ Aquell any va rebre el premi del CFDA al millor dissenyador nou i el suport econ
 
 ### La frase i el documentari
 
-Cap a la tardor de 2017, Adrover va publicar a Instagram, en majúscules, «The DESIGNER Miguel Adrover is dead», amb una foto seva nu estirat a l'herba. Va aclarir que qui havia mort era «el dissenyador» Miguel Adrover, no la persona [27], [28]. La data és deduïda: la font la situa «al setembre» en un article de principis de 2018 [per verificar l'any].
+Cap a la tardor de 2017, Adrover va publicar a Instagram, en majúscules, «The DESIGNER Miguel Adrover is dead», amb una foto seva nu estirat a l'herba. Va aclarir que qui havia mort era «el dissenyador» Miguel Adrover, no la persona [27], [28]. La data és deduïda: un article de principis del 2018 la situa «al setembre», que ha de ser el del 2017.
 
 {% include obra.html autor="Gonzalo Hergueta" titol="The Designer Is Dead" any="2025" tecnica="Documental" museu="Little Spain; estrena a l'Atlàntida Mallorca Film Fest [29], [30]" text="Documentari sobre Adrover produït per Little Spain, la productora de C. Tangana. El títol neix d'aquella frase del dissenyador [29]. Es va estrenar l'1 d'agost de 2025 a l'Atlàntida Mallorca Film Fest i va arribar a les sales el 10 d'abril de 2026 [29], [30]. Segons la crítica de Forbes, la idea que «el dissenyador ha mort» és enganyosa: el que desapareix és una de les seves identitats, i en neixen d'altres (el cambrer, l'interiorista, el creador d'espais) [31]. Connexió: aquí la mort és biogràfica. No es parla de com es llegeix una obra, sinó d'una persona que surt d'un paper." enllac="https://www.filmin.es/pelicula/the-designer-is-dead" %}
 
@@ -152,7 +152,7 @@ Lectura meva, en forma de preguntes perquè hi pensi:<br>**Levine i Evans.** Si 
 
 **8.** Sanchez, K. (s. d.). *The A-Z guide to Maison Margiela*. SSENSE. [https://www.ssense.com/en/editorial/fashion/maison-margiela-guide](https://www.ssense.com/en/editorial/fashion/maison-margiela-guide)
 
-**9.** Wallpaper*. (2025, 28 de gener). *Glenn Martens is headed to Maison Margiela as the house's new creative director*. [https://www.wallpaper.com/fashion-beauty/glenn-martens-is-new-creative-director-maison-margiela](https://www.wallpaper.com/fashion-beauty/glenn-martens-is-new-creative-director-maison-margiela)
+**9.** Wallpaper\*. (2025, 28 de gener). *Glenn Martens is headed to Maison Margiela as the house's new creative director*. [https://www.wallpaper.com/fashion-beauty/glenn-martens-is-new-creative-director-maison-margiela](https://www.wallpaper.com/fashion-beauty/glenn-martens-is-new-creative-director-maison-margiela)
 
 **10.** Li, R. (2016, 18 d'abril). *Master class: Maison Margiela*. Grailed. [https://www.grailed.com/drycleanonly/masterclass-maison-margiela](https://www.grailed.com/drycleanonly/masterclass-maison-margiela)
 

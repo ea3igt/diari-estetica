@@ -174,8 +174,8 @@ Però la intenció, la fixa qui fa la foto o qui la mira? Hi ha fotografies fete
 ## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 6: El Pop Art i la cultura del consum (1950-1960)* [Material de classe]. ERAM, Universitat de Girona.
-[^alloway]: Alloway, L. (1958, febrer). The arts and the mass media. *Architectural Design*. [per verificar: volum i pàgines] Sobre l'atribució del terme: [Lawrence Alloway](https://en.wikipedia.org/wiki/Lawrence_Alloway) (Wikipedia, consulta d'orientació).
-[^hamilton]: Hamilton, R. (1957, 16 de gener). [Carta a Peter i Alison Smithson]. Text consultat a [warholstars.org](https://www.warholstars.org/warhol/warhol1/andy/warhol/articles/popart/hamilton.html). Publicada a *Collected words 1953-1982* (Thames and Hudson, 1982). [per verificar: pàgina]
+[^alloway]: Alloway, L. (1958, febrer). The arts and the mass media. *Architectural Design*, *28*(2), 84-85. Sobre l'atribució del terme: [Lawrence Alloway](https://en.wikipedia.org/wiki/Lawrence_Alloway) (Wikipedia, consulta d'orientació).
+[^hamilton]: Hamilton, R. (1957, 16 de gener). [Carta a Peter i Alison Smithson]. Text consultat a [warholstars.org](https://www.warholstars.org/warhol/warhol1/andy/warhol/articles/popart/hamilton.html). Publicada a *Collected words 1953-1982* (Thames and Hudson, 1982).
 [^arnold]: Arnold, M. (1869). *Culture and anarchy: An essay in political and social criticism*. Smith, Elder & Co. [Project Gutenberg](https://gutenberg.org/ebooks/4212).
 [^benjamin]: Benjamin, W. (1936). L'œuvre d'art à l'époque de sa reproduction mécanisée (P. Klossowski, Trad.). *Zeitschrift für Sozialforschung*, *5*(1). (Obra escrita el 1935).
 [^baudrillard]: Baudrillard, J. (1970). *La société de consommation: Ses mythes, ses structures*. Denoël. Baudrillard, J. (1981). *Simulacres et simulation*. Galilée.

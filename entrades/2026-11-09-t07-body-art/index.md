@@ -140,7 +140,7 @@ L'informe recull també les decisions que l'acció haurà de prendre: la instruc
 
 Obres de la classe. Totes tenen drets vigents: se'n dona la fitxa i, quan n'hi ha, l'enllaç a la font.
 
-{% include obra.html autor="George Maciunas" titol="Solo for Rich Man" any="1962" tecnica="Partitura d'acció" museu="The Museum of Modern Art, Nova York (col·lecció Gilbert and Lila Silverman Fluxus) [per verificar: número d'inventari]" text="Partitura per a un intèrpret. L'obra no és el paper, sinó l'acció que provoca cada vegada que algú la interpreta." %}
+{% include obra.html autor="George Maciunas" titol="Solo for Rich Man" any="1962" tecnica="Partitura d'acció" museu="The Museum of Modern Art, Nova York (col·lecció Gilbert and Lila Silverman Fluxus)" text="Partitura per a un intèrpret. L'obra no és el paper, sinó l'acció que provoca cada vegada que algú la interpreta." %}
 
 {% include obra.html autor="Yoko Ono" titol="Cut Piece" any="1964" tecnica="Performance" museu="Estrena: Yamaichi Hall, Kyoto, 20 de juliol de 1964" enllac="https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/yoko-ono-cut-piece-1964/" text="L'artista, asseguda i immòbil; el públic, amb unes tisores, li talla la roba. La versió filmada pels germans Maysles al Carnegie Recital Hall (1965) és la que se sol veure." %}
 

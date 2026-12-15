@@ -9,7 +9,7 @@ permalink: /bibliografia/
 * Índex
 {:toc}
 
-Aquesta bibliografia recull els textos de referència que he fet servir a les entrades i als annexos: el material de classe, els llibres i articles teòrics i crítics, els catàlegs d'exposició i les tesis. Només hi ha les obres que he consultat directament; quan una obra l'he coneguda a través d'una altra, hi consta la font que he llegit. Les fitxes d'obra de les webs dels museus, les notes de premsa i els articles de premsa no hi són: es poden consultar a les referències de cada entrada i de cada annex.
+Aquesta bibliografia recull els textos de referència que he fet servir a les entrades i als annexos: el material de classe, els llibres i articles teòrics i crítics, els catàlegs d'exposició i les tesis. Quan una entrada o un annex indica que una obra no l'he consultada directament, sinó a través d'una altra font, aquí només hi consta la font que he llegit. Les fitxes d'obra de les webs dels museus, les notes de premsa i els articles de premsa no hi són: es poden consultar a les referències de cada entrada i de cada annex.
 
 ## Material de classe
 
@@ -61,8 +61,6 @@ Baudrillard, J. (1970). *La société de consommation: Ses mythes, ses structure
 
 Baudrillard, J. (1981). *Simulacres et simulation*. Galilée.
 
-Beardsley, M. C. (1982). *The aesthetic point of view: Selected essays*. Cornell University Press.
-
 Bell, C. (1914). *Art*. Chatto & Windus. [https://www.gutenberg.org/ebooks/16917](https://www.gutenberg.org/ebooks/16917)
 
 Benjamin, W. (1931). Kleine Geschichte der Photographie. *Die literarische Welt*, *7*(38-40).
@@ -71,17 +69,13 @@ Benjamin, W. (1936). L'œuvre d'art à l'époque de sa reproduction mécanisée 
 
 Bishop, C. (2012). *Artificial hells: Participatory art and the politics of spectatorship*. Verso.
 
-Boden, M. A. (2014). Creativity and artificial intelligence: A contradiction in terms? A *The philosophy of creativity* (cap. 11). Oxford University Press.
+Boden, M. A. (2014). Creativity and artificial intelligence: A contradiction in terms? A E. S. Paul i S. B. Kaufman (Eds.), *The philosophy of creativity: New essays*. Oxford University Press.
 
 Bourdieu, P. (Dir.). (1965). *Un art moyen: Essai sur les usages sociaux de la photographie*. Les Éditions de Minuit.
 
 Bourriaud, N. (1998). *Esthétique relationnelle*. Les presses du réel.
 
-Breton, A. (1924). *Manifeste du surréalisme*. Éditions du Sagittaire.
-
 Burke, E. (1887). A philosophical inquiry into the origin of our ideas of the sublime and beautiful. A *The works of the Right Honourable Edmund Burke* (Vol. 1). John C. Nimmo. (Obra original publicada el 1757). [https://www.gutenberg.org/files/15043/15043-h/15043-h.htm](https://www.gutenberg.org/files/15043/15043-h/15043-h.htm)
-
-Conrath, R. (2023). Andy Warhol in stitches. A *Between images: Montage and the problems of relation*. Oxford University Press. [https://academic.oup.com/book/55130/chapter/423954976](https://academic.oup.com/book/55130/chapter/423954976)
 
 Crenshaw, K. (1989). Demarginalizing the intersection of race and sex: A Black feminist critique of antidiscrimination doctrine, feminist theory and antiracist politics. *University of Chicago Legal Forum*, *1989*(1), 139-167.
 
@@ -113,13 +107,11 @@ Foucault, M. (1969). Qu'est-ce qu'un auteur? *Bulletin de la Société français
 
 Freud, S. (1908). Der Dichter und das Phantasieren. *Neue Revue*, *1*, 716-724. [https://www.freudedition.net/werke/der-dichter-und-das-phantasieren/druckschrift](https://www.freudedition.net/werke/der-dichter-und-das-phantasieren/druckschrift)
 
-Freud, S. (1928). Fetischismus. A *Gesammelte Schriften* (Vol. 11, pp. 395-401). Internationaler Psychoanalytischer Verlag. (Obra original publicada el 1927).
+Freud, S. (1928). Fetischismus. A *Gesammelte Schriften* (Bd. 11, pp. 395-401). Internationaler Psychoanalytischer Verlag. (Obra original publicada el 1927).
 
 Freud, S. (1930). *Das Unbehagen in der Kultur*. Internationaler Psychoanalytischer Verlag.
 
 Freud, S. (1960). *Briefe 1873-1939*. S. Fischer.
-
-Fried, M. (1967). Art and objecthood. *Artforum*, *5*(10), 12-23.
 
 Gaut, B. (2005). The cluster account of art defended. *The British Journal of Aesthetics*, *45*(3), 273-288.
 
@@ -128,6 +120,8 @@ Givhan, R. (2025). *Make it ours: Crashing the gates of culture with Virgil Ablo
 Gómez del Castillo Dávila, I. (2023). Efugios y refugios de Remedios Varo: un acercamiento al exilio desde el concepto de liminalidad. *Hastapenak. Revista de Historia Contemporánea y Tiempo Presente*, (6). [https://dialnet.unirioja.es/descarga/articulo/9232758.pdf](https://dialnet.unirioja.es/descarga/articulo/9232758.pdf)
 
 Goodman, N. (1978). When is art? A *Ways of worldmaking* (pp. 57-70). Hackett.
+
+Gough, T. (2016). Theatricality and sincerity. *View. Theories and Practices of Visual Culture*, (15). [https://doi.org/10.36854/widok/2016.15.756](https://doi.org/10.36854/widok/2016.15.756)
 
 Hamilton, R. (1982). [Carta a Peter i Alison Smithson, 16 de gener de 1957]. A *Collected words 1953-1982*. Thames and Hudson.
 
@@ -173,21 +167,15 @@ McLuhan, M. (1964). *Understanding media: The extensions of man*. McGraw-Hill.
 
 Metz, C. (1985). Photography and fetish. *October*, *34*, 81-90.
 
-Milner, M. (2010). *On not being able to paint*. Routledge. (Obra original publicada el 1950 amb el pseudònim Joanna Field).
-
-Morris, R. (1968). Notes on sculpture. A G. Battcock (Ed.), *Minimal art: A critical anthology*. E. P. Dutton. (Publicat originalment a *Artforum* el 1966).
-
 Newman, B. (1948). The sublime is now. *The Tiger's Eye*, (6), 52-53.
 
 Nietzsche, F. (1910). *The birth of tragedy; or, Hellenism and pessimism* (W. A. Haussmann, Trad.). T. N. Foulis. (Obra original publicada el 1872).
 
 O'Doherty, B. (1999). *Inside the white cube: The ideology of the gallery space* (ed. ampliada). University of California Press. (Obra original publicada el 1976).
 
-Plató. (s. d.). *República*, llibre X (Platonic Foundation, Trad.). [https://www.platonicfoundation.org/translation/republic/republic-book-10/](https://www.platonicfoundation.org/translation/republic/republic-book-10/)
+Plató. (s. d.). *República, llibre X* (Platonic Foundation, Trad.). [https://www.platonicfoundation.org/translation/republic/republic-book-10/](https://www.platonicfoundation.org/translation/republic/republic-book-10/)
 
 Pottenger, D. (2021). *Alchemy, Jung, and Remedios Varo: Cultural complexes and the redemptive power of the abjected feminine* (R. Pottenger, Ed.). Routledge.
-
-Rodman, S. (1957). *Conversations with artists*. Devin-Adair.
 
 Saarinen, J. A. (2015). The concept of the oceanic feeling in artistic creativity and in the analysis of visual artworks. *Journal of Aesthetic Education*, *49*(3), 15-31. [https://doi.org/10.5406/jaesteduc.49.3.0015](https://doi.org/10.5406/jaesteduc.49.3.0015)
 
@@ -201,9 +189,9 @@ Venturi, R. (1966). *Complexity and contradiction in architecture*. The Museum o
 
 Venturi, R., Scott Brown, D., i Izenour, S. (1972). *Learning from Las Vegas*. MIT Press.
 
-Warhol, A., i Colacello, B. (1979). *Andy Warhol's exposures*. Andy Warhol Books; Grosset & Dunlap.
-
 Weitz, M. (1956). The role of theory in aesthetics. *The Journal of Aesthetics and Art Criticism*, *15*(1), 27-35.
+
+Wilson, P. (2019). The Afronaut and retrofuturism in Africa. *ASAP/Journal*, *4*(1), 139-166. [https://muse.jhu.edu/article/723949](https://muse.jhu.edu/article/723949)
 
 Wollheim, R. (1980). *Art and its objects* (2a ed.). Cambridge University Press.
 
@@ -216,8 +204,6 @@ Wollheim, R. (1987). *Painting as an art*. Princeton University Press.
 <div class="bibliografia" markdown="1">
 
 Faruqee, A. (2009). The Kantian sublime: Why care? A *Why theory* [Catàleg d'exposició]. CalArts. [https://faruqeedriscollstudio.com/the-kantian-sublime-why-care/](https://faruqeedriscollstudio.com/the-kantian-sublime-why-care/)
-
-Fundación Banco Exterior. (1988). *Remedios Varo* [Catàleg d'exposició].
 
 Respini, E. (2012). Will the real Cindy Sherman please stand up? A *Cindy Sherman* [Catàleg d'exposició]. The Museum of Modern Art. [https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/eva-respini-will-the-real-cindy-sherman-please-stand-up.pdf](https://www.moma.org/momaorg/shared/pdfs/docs/learn/courses/eva-respini-will-the-real-cindy-sherman-please-stand-up.pdf)
 

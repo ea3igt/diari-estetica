@@ -5,7 +5,7 @@ subtitol: "Informe d'estudi del Tema 6: del dibuix calcat al rodet diari, i les 
 date: 2026-11-05
 tema: 6
 tipus: annex
-us_ia: "Informe d'estudi elaborat amb ajuda d'IA (Claude) a partir de la meva tria de fils: recerca web amb fonts per a cada dada, discrepàncies entre fonts indicades, punts no comprovats marcats [per verificar] i propostes per a la meva pràctica, validades per mi. Detall a la metodologia."
+us_ia: "Informe d'estudi elaborat amb ajuda d'IA (Claude) a partir de la meva tria de fils: recerca web amb fonts per a cada dada, discrepàncies entre fonts indicades, punts no comprovats indicats i propostes per a la meva pràctica, validades per mi. Detall a la metodologia."
 ---
 
 * Índex
@@ -16,7 +16,7 @@ Aquest annex reprodueix el meu informe d'estudi del Tema 6 (versió 2, 5 de nove
 
 A la classe del 2 de novembre vaig anotar que Andy Warhol «va treballar com a fotògraf de moda i de retrat» i ho vaig marcar per explorar [1a]. Aquest informe fa dues coses. Primer, reconstrueix amb fonts de museus i de la Fundació Warhol quan i com la fotografia entra a la seva obra, per saber què hi ha de cert en la meva nota. Després, mira què en pot treure un fotògraf que fa moda i retrat, com és el meu cas a Qstura.
 
-Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan dues fonts no coincideixen en una data, ho indico. El que no he pogut comprovar porta la marca [per verificar].
+Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan dues fonts no coincideixen en una data, ho indico. Quan no he pogut comprovar una dada, ho dic.
 {: .annex-avis}
 
 ## 01 · La pregunta dels apunts
@@ -88,7 +88,7 @@ El gener de 1987 la Robert Miller Gallery de Nova York va inaugurar l'única exp
 
 Un fet que no coneixia: **moltes de les cosides que hi ha avui als museus es van cosir després de la seva mort.** Segons l'Stedelijk Museum d'Amsterdam, a la Factory es va trobar una pila de fotografies al costat de la màquina de cosir, a punt per acabar [27]. Es van completar seguint les seves instruccions [28] i la Fundació Warhol les va donar a museus el 2015. Les fitxes ho diuen clarament: «cosit pòstumament, 2004» al Reina Sofía [19], [22], [23], o «cosida pòstumament el 2014, només amb finalitat expositiva, no està a la venda» a l'etiqueta d'una obra del Moderna Museet [29].
 
-El Museo Reina Sofía té almenys tres fotografies cosides de Warhol, donades per la Fundació el 2015: *Garbage* (AD07191), *Cake Mixes* (AD07190) i *Jock Soto* (AD07186). Són quatre còpies d'època (circa 1976-1986) cosides amb fil blanc el 2004 [19], [22], [23]. Si estan exposades o no: [per verificar]. És el lloc més proper per veure-les en directe.
+El Museo Reina Sofía té almenys tres fotografies cosides de Warhol, donades per la Fundació el 2015: *Garbage* (AD07191), *Cake Mixes* (AD07190) i *Jock Soto* (AD07186). Són quatre còpies d'època (circa 1976-1986) cosides amb fil blanc el 2004 [19], [22], [23]. No sé si ara estan exposades; caldria preguntar-ho al museu. És el lloc més proper per veure-les en directe.
 {: .aplicacio data-label="A Madrid: el Reina Sofía"}
 
 ### Com es poden llegir
@@ -129,7 +129,7 @@ Warhol fotografiava amb distància i sense voler entrar en la persona, i la seva
 ## 06 · Fils oberts
 
 - Les fotografies d'Edward Wallowitch i el debat sobre quantes obres de Warhol en surten.
-- Les Polaroid de 1958 a 1963: el llibre *Andy Warhol: Polaroids 1958-1987* de Taschen podria aclarir com eren aquestes primeres fotos [10]. [per verificar: autor i any de l'edició]
+- Les Polaroid de 1958 a 1963: el llibre *Andy Warhol. Polaroids 1958-1987* (Taschen, 2015) podria aclarir com eren aquestes primeres fotos [10], [32].
 - Benjamin i la pèrdua de l'aura aplicats als fulls de contactes: si hi ha 130.000 preses, on és l'obra?
 - Veure les cosides del Reina Sofía en directe.
 - *Interview*, la revista que Warhol va fundar el 1969, i el seu paper en la fotografia de moda i de celebritat [15].
@@ -191,7 +191,7 @@ Referències amb dades bibliogràfiques d'estil APA i numeració interna per fac
 
 **23.** Museo Nacional Centro de Arte Reina Sofía. (s. d.). *Andy Warhol. Jock Soto* (AD07186). [https://museoreinasofia.es/en/collections/artwork/jock-soto](https://museoreinasofia.es/en/collections/artwork/jock-soto)
 
-**24.** Collector Daily. (2020). *Andy Warhol Photography: 1967-1987 @Jack Shainman*. [https://collectordaily.com/andy-warhol-photography-1967-1987-jack-shainman](https://collectordaily.com/andy-warhol-photography-1967-1987-jack-shainman). [per verificar: autor i data exacta]
+**24.** Collector Daily. (2020, 5 de febrer). *Andy Warhol Photography: 1967-1987 @Jack Shainman*. [https://collectordaily.com/andy-warhol-photography-1967-1987-jack-shainman](https://collectordaily.com/andy-warhol-photography-1967-1987-jack-shainman).
 
 **25.** Spencer Museum of Art, University of Kansas. (s. d.). *Andy Warhol. Michelle Loud and Christopher Makos* (2008.0181). [https://spencerart.ku.edu/art/collections-online/object/41692](https://spencerart.ku.edu/art/collections-online/object/41692)
 
@@ -206,3 +206,5 @@ Referències amb dades bibliogràfiques d'estil APA i numeració interna per fac
 **30.** Art Gallery of South Australia. (s. d.). *Curator's insight: Andy Warhol and photography: A social media*. [https://www.agsa.sa.gov.au/whats-on/exhibitions/andy-warhol-photography-a-social-media/curators-insight-andy-warhol-photography-a-social-media/](https://www.agsa.sa.gov.au/whats-on/exhibitions/andy-warhol-photography-a-social-media/curators-insight-andy-warhol-photography-a-social-media/)
 
 **31.** Conrath, R. (2023). Andy Warhol in stitches. A *Between images: Montage and the problems of relation*. Oxford University Press. [https://academic.oup.com/book/55130/chapter/423954976](https://academic.oup.com/book/55130/chapter/423954976)
+
+**32.** Woodward, R. B. (2015). *Andy Warhol. Polaroids 1958-1987* (R. Golden, Ed.). Taschen.

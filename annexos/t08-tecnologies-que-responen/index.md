@@ -16,7 +16,7 @@ Aquest annex reprodueix el meu informe d'estudi del Tema 8 (versió 1, 16 de nov
 
 A la classe del 16 de novembre, la presentació definia el media art per tres trets. El primer era la integració de moltes tecnologies: imatges generades amb dades científiques, hologrames, projeccions interactives, sensors que reaccionen al moviment o al so i xarxes que connecten espais llunyans [1], [1a]. M'interessen les quatre primeres, i sobretot l'última, per una raó pràctica: a l'exposició que preparo d'*On la tela encara vola* hi vull una gran fotografia amb música generativa que respongui a la interacció del públic. Aquest informe segueix com han evolucionat aquestes quatre línies des dels anys seixanta fins avui, amb una obra o dues de cada etapa, i acaba amb les possibilitats concretes que en surten per a aquesta peça. L'exposició encara no té ni lloc ni data.
 
-Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan una lectura és meva i no de les fonts, ho dic. El que no he pogut comprovar porta la marca [per verificar].
+Les referències numèriques remeten a la llista final. [1] és la presentació de la classe i [1a], els meus apunts. Quan una lectura és meva i no de les fonts, ho dic. Quan no he pogut comprovar una dada, ho dic.
 {: .annex-avis}
 
 ## 01 · Un mapa de cinquanta anys
@@ -239,11 +239,11 @@ Myron Krueger, *Artificial Reality* (1983): el text fundacional de l'art interac
 
 **14.** Krueger, M. W. (1983). *Artificial reality*. Addison-Wesley. Sobre *Videoplace*: *Videoplace*. (s. d.). A *Wikipedia*. [https://en.wikipedia.org/wiki/Videoplace](https://en.wikipedia.org/wiki/Videoplace) (consulta d'orientació)
 
-**15.** ZKM | Center for Art and Media Karlsruhe. (s. d.). *Jeffrey Shaw: The Legible City*. [https://zkm.de/en/node/8098](https://zkm.de/en/node/8098)
+**15.** ZKM \| Center for Art and Media Karlsruhe. (s. d.). *Jeffrey Shaw: The Legible City*. [https://zkm.de/en/node/8098](https://zkm.de/en/node/8098)
 
 **16.** Smithsonian American Art Museum. (s. d.). *Text Rain* (2015.14). [https://americanart.si.edu/node/53916](https://americanart.si.edu/node/53916). Origen: Transliteracies Project. (s. d.). *Text Rain*. University of California, Santa Barbara.
 
-**17.** Adriaansens, A. i Brouwer, J. (2002). Alien relationships from public space: A winding dialog with Rafael Lozano-Hemmer. A J. Brouwer i A. Mulder (Ed.), *TransUrbanism*. V2_Publishing [per verificar: editorial]. [https://www.lozano-hemmer.com/texts/bibliography/articles_interviews_essays/Transurbanism_2002_aa-jb.pdf](https://www.lozano-hemmer.com/texts/bibliography/articles_interviews_essays/Transurbanism_2002_aa-jb.pdf)
+**17.** Adriaansens, A. i Brouwer, J. (2002). Alien relationships from public space: A winding dialog with Rafael Lozano-Hemmer. A J. Brouwer, A. Mulder i L. Martz (Eds.), *TransUrbanism*. V2_Publishing; NAi Publishers. [https://www.lozano-hemmer.com/texts/bibliography/articles_interviews_essays/Transurbanism_2002_aa-jb.pdf](https://www.lozano-hemmer.com/texts/bibliography/articles_interviews_essays/Transurbanism_2002_aa-jb.pdf)
 
 **18.** Ars Electronica. (2007). *Augmented Sculpture v. 1.2* (Pablo Valbuena). [https://webarchive.ars.electronica.art/en/archives/festival_archive/festival_catalogs/festival_artikel.asp%3FiProjectID=14328.html](https://webarchive.ars.electronica.art/en/archives/festival_archive/festival_catalogs/festival_artikel.asp%3FiProjectID=14328.html)
 
