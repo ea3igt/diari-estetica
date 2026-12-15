@@ -221,10 +221,10 @@ L'informe de Freud (secció 11) recull la tesi de Rosalind Krauss [35]: el que u
 
 ## 07 · Per a la meva pràctica fotogràfica
 
-A *Als que es queden* treballo amb fotografia escenificada. De Walker en puc agafar la regla de resoldre la imatge a la presa: si l'escena ha de ser estranya, que ho sigui davant la càmera, no a l'edició.
+A [*Als que es queden*]({{ '/projectes/#als-que-es-queden' | relative_url }}) treballo amb fotografia escenificada. De Walker en puc agafar la regla de resoldre la imatge a la presa: si l'escena ha de ser estranya, que ho sigui davant la càmera, no a l'edició.
 {: .aplicacio data-label="Escena construïda"}
 
-La lliçó d'Avedon que Walker repeteix, donar un personatge al model en lloc de posar-lo [11], val per al projecte amb la ballarina i per a les sessions de moda de Qstura.
+La lliçó d'Avedon que Walker repeteix, donar un personatge al model en lloc de posar-lo [11], val per al projecte amb la ballarina ([*On la tela encara vola*]({{ '/projectes/#on-la-tela' | relative_url }})) i per a les sessions de moda de [Qstura]({{ '/projectes/#qstura' | relative_url }}).
 {: .aplicacio data-label="Donar un personatge"}
 
 Provar una sola variable surrealista: un objecte desproporcionat en una escena realista, i observar si l'efecte és de conte (Walker) o d'inquietud (sinistre).

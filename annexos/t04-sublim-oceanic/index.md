@@ -113,7 +113,7 @@ En aquest capítol Freud no desenvolupa una teoria de l'art basada en el sentime
 Sentir unitat amb l'obra i explicar com s'ha creat són dos problemes diferents.
 {: .en-una-frase}
 
-Ho resumeixo breument, perquè ja ho he treballat amb el professor Francesc Font.
+Ho resumeixo breument, perquè ja ho he treballat amb el professor [Francesc Font]({{ '/projectes/#francesc-font' | relative_url }}).
 
 Segons la revisió de **Jussi Saarinen**, Ehrenzweig diferencia una atenció de superfície, discriminadora, d'una percepció profunda menys diferenciada. Proposa tres fases creatives: fragmentació i projecció, integració maníaco-oceànica i reintegració. És un model psicoanalític, no una seqüència experimentalment establerta per a tots els artistes [14, preprint, pp. 3–4].
 
@@ -188,7 +188,7 @@ He deixat fora una frase de Sugimoto sobre Rothko i una afirmació sobre la fam�
 El marc teòric pot ajudar a formular una prova; l'efecte de les imatges s'haurà d'observar després.
 {: .en-una-frase}
 
-Proposo dues vies per relacionar el cos de la Júlia amb la tela: una presència més delimitada i una figura que es desdibuixa. Són possibilitats per provar, no una nova direcció del projecte.
+Proposo dues vies per relacionar el cos de la Júlia, la ballarina del [projecte]({{ '/projectes/#on-la-tela' | relative_url }}), amb la tela: una presència més delimitada i una figura que es desdibuixa. Són possibilitats per provar, no una nova direcció del projecte.
 
 Provar una figura vertical, quieta o gairebé quieta, dins d'un camp ampli de tela. La comparació amb el *zip* pot ajudar a observar proporció, interrupció i presència. **El cos no és l'equivalent històric o simbòlic del *zip***: l'analogia es limita a una relació compositiva que cal comprovar a les imatges.
 {: .aplicacio data-label="Presència delimitada"}

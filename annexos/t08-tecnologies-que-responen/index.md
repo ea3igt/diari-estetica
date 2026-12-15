@@ -88,7 +88,7 @@ El 1976 va obrir a Nova York el **Museum of Holography**, que va funcionar fins 
 L'abril del 2012, al festival de Coachella, el raper Tupac Shakur, mort el 1996, va «actuar» amb Snoop Dogg. Els mitjans en van dir holograma, però era una imatge de vídeo reflectida en una làmina transparent inclinada sobre l'escenari: el **fantasma de Pepper**, un truc teatral dels anys 1860 [13]. Un holograma de debò enregistra la llum en tres dimensions, i si et mous en veus un altre costat; el fantasma de Pepper és pla. Gairebé tot el que avui s'anuncia com a holograma en concerts i museus és aquest truc o projeccions sobre teles i fums.
 {: .aplicacio data-label="Què és i què no és un holograma"}
 
-Lectura meva: l'holografia autèntica és cara i delicada, i no l'he trobada en cap peça interactiva de les que he revisat. En canvi, el **fantasma de Pepper** és barat i té una cosa poètica per a *On la tela encara vola*: una figura que sura, transparent, com una tela. No és una prioritat per a la peça de la música, però és una porta oberta per a una altra peça.
+Lectura meva: l'holografia autèntica és cara i delicada, i no l'he trobada en cap peça interactiva de les que he revisat. En canvi, el **fantasma de Pepper** és barat i té una cosa poètica per a [*On la tela encara vola*]({{ '/projectes/#on-la-tela' | relative_url }}): una figura que sura, transparent, com una tela. No és una prioritat per a la peça de la música, però és una porta oberta per a una altra peça.
 {: .aplicacio data-label="Per al projecte"}
 
 ## 04 · Projeccions interactives

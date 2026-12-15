@@ -26,7 +26,7 @@ Idees clau de la classe:
 
 ## 2. Què he triat treballar
 
-Als apunts vaig marcar amb una estrella Mark Rothko i Barnett Newman. La presentació defineix el Color Field com una pintura de grans camps de color que busquen «una experiència contemplativa i transcendent».[^montero] Aquesta paraula, *transcendent*, em va portar a un fil que tenia pendent des del Tema 3: el **sentiment oceànic**, que és el marc del meu projecte fotogràfic amb una ballarina, *On la tela encara vola*.
+Als apunts vaig marcar amb una estrella Mark Rothko i Barnett Newman. La presentació defineix el Color Field com una pintura de grans camps de color que busquen «una experiència contemplativa i transcendent».[^montero] Aquesta paraula, *transcendent*, em va portar a un fil que tenia pendent des del Tema 3: el **sentiment oceànic**, que és el marc del meu projecte fotogràfic amb una ballarina, [*On la tela encara vola*]({{ '/projectes/#on-la-tela' | relative_url }}).
 
 La pregunta que em vaig fer és què pot voler dir «transcendent» davant d'una pintura que no representa cap escena religiosa ni cap paisatge. Per respondre-la he seguit dos fils que no van néixer junts: el del **sublim**, de Burke i Kant fins a Newman, i el del **sentiment oceànic**, de Romain Rolland i Freud.
 
@@ -93,7 +93,7 @@ Sugimoto fa el camí invers a Rosenblum: si el crític acosta Rothko al paisatge
 
 ### *On la tela encara vola*
 
-Al projecte amb la Júlia, el cos i la tela comparteixen l'espai de la imatge. Del Color Field en trec dues vies per provar. Una és una presència delimitada: una figura vertical, quieta o gairebé quieta, dins d'un camp ampli de tela, que es pot comparar amb el *zip* de Newman només com a relació compositiva. L'altra és una figura desdibuixada amb moviment o exposició llarga, perquè la tela guanyi pes com a camp, a prop de les vores de Rothko. Cap de les dues no produeix per si sola una experiència oceànica: l'efecte s'haurà de mirar a les imatges.
+Al projecte amb la Júlia, la ballarina, el cos i la tela comparteixen l'espai de la imatge. Del Color Field en trec dues vies per provar. Una és una presència delimitada: una figura vertical, quieta o gairebé quieta, dins d'un camp ampli de tela, que es pot comparar amb el *zip* de Newman només com a relació compositiva. L'altra és una figura desdibuixada amb moviment o exposició llarga, perquè la tela guanyi pes com a camp, a prop de les vores de Rothko. Cap de les dues no produeix per si sola una experiència oceànica: l'efecte s'haurà de mirar a les imatges.
 {: .aplicacio data-label="Aplicació fotogràfica proposada"}
 
 L'escala també compta: Newman i Rothko pensaven la mida i la distància com a part de l'obra. Una prova senzilla seria comparar la mateixa imatge en dues mides i a dues distàncies.

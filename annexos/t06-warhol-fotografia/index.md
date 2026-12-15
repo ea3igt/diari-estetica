@@ -109,7 +109,7 @@ Conrath, R. (2023). Andy Warhol in stitches. A *Between images: Montage and the 
 Són propostes per provar, no una manera nova de treballar.
 {: .en-una-frase}
 
-Warhol i jo tenim un punt en comú inesperat: ell va començar a la moda i jo hi treballo com a fotògraf, a Qstura. Hi ha quatre procediments seus que es poden assajar.
+Warhol i jo tenim un punt en comú inesperat: ell va començar a la moda i jo hi treballo com a fotògraf, a [Qstura]({{ '/projectes/#qstura' | relative_url }}), una escola de moda i costura. Hi ha quatre procediments seus que es poden assajar.
 
 Un format fix per a una sèrie de retrats: fons llis, distància curta, un sol flaix fort i frontal, la mateixa alçada de càmera. Moltes preses per persona, ensenyant-les al moment perquè la persona hi participi, com feia Warhol amb la Polaroid [11], [12]. Amb la Nikon Z6 II i un Godox ho puc fer igual, mirant la pantalla amb el retratat. L'interès no és cada retrat sinó la sèrie: tothom igualat pel mateix dispositiu.
 {: .aplicacio data-label="Aplicació fotogràfica proposada: el protocol Big Shot"}

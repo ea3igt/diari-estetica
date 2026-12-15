@@ -140,7 +140,7 @@ Aquestes diapositives les vam fer a l'inici de la classe del 23 de novembre. Els
 
 ## 2. Què he triat treballar
 
-La presentació deia que el media art integra moltes tecnologies: imatges generades amb dades científiques, hologrames, projeccions interactives, sensors que reaccionen al moviment o al so. M'interessava veure com han evolucionat aquestes quatre línies en els darrers cinquanta anys, i sobretot la dels sensors, perquè a l'exposició que preparo d'*On la tela encara vola* hi vull una gran fotografia amb música generativa que respongui a la interacció del públic.
+La presentació deia que el media art integra moltes tecnologies: imatges generades amb dades científiques, hologrames, projeccions interactives, sensors que reaccionen al moviment o al so. M'interessava veure com han evolucionat aquestes quatre línies en els darrers cinquanta anys, i sobretot la dels sensors, perquè a l'exposició que preparo d'[*On la tela encara vola*]({{ '/projectes/#on-la-tela' | relative_url }}) hi vull una gran fotografia amb música generativa que respongui a la interacció del públic.
 
 En va sortir un informe d'estudi, que és a l'[Annex 10]({{ '/annexos/t08-tecnologies-que-responen/' | relative_url }}).
 
@@ -191,7 +191,7 @@ L'espectacularitat de les seves imatges m'ha agradat i em pot donar idees per m�
 
 - **Tecnologies que responen:** treballat a l'[Annex 10]({{ '/annexos/t08-tecnologies-que-responen/' | relative_url }}). La peça de música generativa de l'exposició és en curs i les decisions s'aniran prenent.
 - **Fotografiar el moviment:** com mostro la dansa a *On la tela encara vola* si la foto congela un instant?
-- **El *feedback* i l'error com a llenguatge:** una càmera que es mira a si mateixa, un senyal que llisca. Ho conec des de l'enginyeria i la ràdio, on el *feedback* és un problema a evitar. Aquí és una forma d'expressió.
+- **El *feedback* i l'error com a llenguatge:** una càmera que es mira a si mateixa, un senyal que llisca. Ho conec de la meva feina d'enginyer de telecomunicacions i de la ràdio, on el *feedback* és un problema a evitar. Aquí és una forma d'expressió.
 - **Ellen Sandor i la fotografia expandida:** la fotografia analògica barrejada amb ordinador i holografia. On s'acaba la fotografia?
 - **El camp expandit aplicat a la fotografia:** si l'escultura es defineix per allò que no és, què passa amb la fotografia quan surt del paper i es converteix en instal·lació o projecció?
 - **El poble global, seixanta anys després:** McLuhan ho veia amb esperança; la llista de riscos de la presentació s'assembla molt a les xarxes d'avui.

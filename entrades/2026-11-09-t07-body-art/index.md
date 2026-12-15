@@ -59,7 +59,7 @@ Fluxus defensa la intersecció entre art i vida quotidiana; el joc, l'atzar i la
 
 A classe vam veure un vídeo de *Solo for Rich Man*, una de les partitures d'acció que Maciunas va escriure el 1962,[^maciunas] i un altre de *Cut Piece* de **Yoko Ono**: l'artista seu a terra, immòbil, amb unes tisores al davant, i el públic puja a l'escenari i li va tallant la roba. Ono la va estrenar a Kyoto el 20 de juliol de 1964; la versió més coneguda és la del Carnegie Recital Hall de Nova York (21 de març de 1965), filmada pels germans Albert i David Maysles.[^cutpiece]
 
-*Cut Piece* em va donar una idea per al meu projecte *On la tela encara vola*, que vaig anotar al marge: «tallar i omplir un tub d'assaig gran».
+*Cut Piece* em va donar una idea per al meu projecte [*On la tela encara vola*]({{ '/projectes/#on-la-tela' | relative_url }}), que vaig anotar al marge: «tallar i omplir un tub d'assaig gran».
 {: .aplicacio data-label="Una idea per al meu projecte"}
 
 ### Happenings
@@ -168,7 +168,7 @@ L'altra idea va ser girar la de Yoko Ono. A *Cut Piece* el públic treu: desfà,
 - **La documentació:** de *Shoot* només queden vuit segons de filmació i unes fotos. Què és l'obra, l'acció o el que en queda? Aquí la fotografia té un paper central.
 - **Art = experiència:** si l'obra només existeix mentre passa, què veu qui no hi era?
 - **Posthumanisme:** Orlan i Stelarc, el cos com a construcció i el cos ampliat per la tecnologia.
-- **El cos i la roba:** del punk a McQueen i Kawakubo, un fil que toca de prop la meva feina a Qstura.
+- **El cos i la roba:** del punk a McQueen i Kawakubo, un fil que toca de prop la meva feina a [Qstura]({{ '/projectes/#qstura' | relative_url }}).
 
 ## 7. Referències
 

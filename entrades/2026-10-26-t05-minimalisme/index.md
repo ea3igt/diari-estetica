@@ -78,7 +78,7 @@ La fórmula «la forma segueix la funció» no és de Mies, sinó de Louis Sulli
 
 Als apunts vaig anotar que el que més va subratllar la professora era l'**espai i la percepció**: la relació entre l'espectador i l'obra, tenint en compte l'espai on passa. Quan ho escrivia pensava en la fotografia. Si una escultura de Morris canvia segons on és i des d'on la mirem, què passa amb una fotografia, que sembla plana i tancada en ella mateixa?
 
-He seguit dos camins. El principal és **l'espai on es mostra la fotografia**: la mida, l'alçada, la seqüència, el marc i la sala. El segon és **com es fotografia una obra o un cos que depenen del lloc**, que m'interessa per al meu projecte amb una ballarina, *On la tela encara vola*.
+He seguit dos camins. El principal és **l'espai on es mostra la fotografia**: la mida, l'alçada, la seqüència, el marc i la sala. El segon és **com es fotografia una obra o un cos que depenen del lloc**, que m'interessa per al meu projecte amb una ballarina, [*On la tela encara vola*]({{ '/projectes/#on-la-tela' | relative_url }}).
 
 En va sortir un informe d'estudi, que és a l'[Annex 7]({{ '/annexos/t05-obra-lloc/' | relative_url }}).
 
@@ -129,7 +129,7 @@ Amb *On la tela encara vola* no he pensat tant en l'espai com en la disposició:
 - **Judd, Morris i Merleau-Ponty: l'obra que no es mira, s'experimenta.** Si l'obra minimalista refusa ser imatge, què en queda quan la fotografiem?
 - **«Com més simple, més hi posa l'espectador».** Es pot provar amb la meva pròpia fotografia.
 - **Música minimalista i dansa contemporània**, i el meu projecte *On la tela encara vola*.
-- **El silenci visual de Jil Sander** i la meva feina com a fotògraf de Qstura.
+- **El silenci visual de Jil Sander** i la meva feina com a fotògraf de [Qstura]({{ '/projectes/#qstura' | relative_url }}).
 - **Videoart: el cos i el temps** en Paik i Nauman.
 
 ## 7. Referències

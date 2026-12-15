@@ -135,7 +135,7 @@ Sobre Abloh, hi he pensat després de la presentació i ara tinc dubtes. No el c
 ## 6. Fils oberts
 
 - **Virgil Abloh i l'afrofuturisme:** treballat a l'[Annex 12]({{ '/annexos/t10-abloh-afrofuturisme/' | relative_url }}).
-- ***The Afronauts* i la fotografia escenificada:** una fotògrafa europea que explica una història africana. Té a veure amb la fotografia escenificada que faig a *Als que es queden*.
+- ***The Afronauts* i la fotografia escenificada:** una fotògrafa europea que explica una història africana. Té a veure amb la fotografia escenificada que faig a [*Als que es queden*]({{ '/projectes/#als-que-es-queden' | relative_url }}).
 - **Fotografiar és parlar per algú:** lliga amb *Cut Piece* (T07) i la posició de poder del fotògraf.
 - **Les xifres de les Guerrilla Girls avui:** el cartell és al MACBA. Quantes dones hi ha a les col·leccions dels museus catalans?
 - **El mural com a obra col·lectiva:** Judith F. Baca fa obres amb el barri, no sobre el barri.

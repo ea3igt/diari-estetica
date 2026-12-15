@@ -108,7 +108,7 @@ Quant a la pregunta que em vaig apuntar a classe, entenc que aquest alliberament
 - **«S'allibera l'art de la raó. Això no va passar abans?»**: el somni i el fantàstic són molt anteriors al 1924; la novetat del surrealisme és convertir-ho en programa, amb la psicoanàlisi com a base.
 - **Una entrada fora d'aula:** des de 2016, Anglès té una ruta amb dinou plaques dedicades a Varo.[^puntavui]
 - **La influència dels primitius italians** en Varo: la suggereix la classe, però cap font consultada no la documenta.
-- **Moda i surrealisme:** Schiaparelli i Man Ray, a prop de la meva fotografia per a una escola de moda.
+- **Moda i surrealisme:** Schiaparelli i Man Ray, a prop de la meva fotografia per a [Qstura]({{ '/projectes/#qstura' | relative_url }}), una escola de moda i costura.
 
 ## 7. Referències
 

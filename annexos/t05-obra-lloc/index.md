@@ -28,8 +28,8 @@ Quan es parla d'espai en fotografia, normalment es pensa en l'espai representat:
 
 | Camí | Pregunta | Per a què em serveix |
 |---|---|---|
-| A. L'espai on es mostra | Com canvia una fotografia segons la mida, l'alçada, la seqüència, el suport i la sala? | Exposar i editar la meva obra (*La fàbrica de la memòria*, Qstura) |
-| B. L'espai que es fotografia | Què es perd i què es pot guanyar quan fotografiem una obra, un lloc o un cos que només existeixen en relació amb l'espai? | *On la tela encara vola*, i fotografiar arquitectura o instal·lacions |
+| A. L'espai on es mostra | Com canvia una fotografia segons la mida, l'alçada, la seqüència, el suport i la sala? | Exposar i editar la meva obra ([*La fàbrica de la memòria*]({{ '/projectes/#fabrica-memoria' | relative_url }}), [Qstura]({{ '/projectes/#qstura' | relative_url }})) |
+| B. L'espai que es fotografia | Què es perd i què es pot guanyar quan fotografiem una obra, un lloc o un cos que només existeixen en relació amb l'espai? | [*On la tela encara vola*]({{ '/projectes/#on-la-tela' | relative_url }}), i fotografiar arquitectura o instal·lacions |
 
 El camí A és el central d'aquest informe (seccions 03 a 05). El camí B ocupa les seccions 06 i 07. La secció 02 posa la base teòrica que comparteixen tots dos.
 
@@ -160,7 +160,7 @@ Són propostes per provar, no una nova direcció dels projectes.
 
 ### *On la tela encara vola*
 
-El projecte va néixer a Púbol, durant el rodatge d'un reel on una ballarina va improvisar una dansa contemporània. Ja treballa el cos de la Júlia i la tela en moviment, i a l'informe del Tema 4 vaig proposar dues vies: una presència més delimitada i una figura que es desdibuixa. Aquest informe hi afegeix una tercera dimensió: **el lloc**.
+El projecte va néixer a Púbol, durant el rodatge d'un reel on una ballarina va improvisar una dansa contemporània. Ja treballa el cos de la Júlia, la ballarina, i la tela en moviment, i a l'informe del Tema 4 vaig proposar dues vies: una presència més delimitada i una figura que es desdibuixa. Aquest informe hi afegeix una tercera dimensió: **el lloc**.
 
 Tres preguntes per a la segona sessió:
 
@@ -179,7 +179,7 @@ Si *On la tela encara vola* s'acaba exposant, el camí A hi torna. La tela és l
 
 ### *La fàbrica de la memòria*
 
-Francesc Font va suggerir per a aquest projecte exposicions de gran format o una web interactiva. Aquest informe dona arguments per pensar-ho: la mida canvia la relació corporal amb la imatge (secció 05), i un espai industrial no diu el mateix que una sala blanca (secció 03). Exposar fotografies d'una fàbrica dins d'una fàbrica seria, en certa manera, una versió del *site* de Smithson.
+[Francesc Font]({{ '/projectes/#francesc-font' | relative_url }}) va suggerir per a aquest projecte exposicions de gran format o una web interactiva. Aquest informe dona arguments per pensar-ho: la mida canvia la relació corporal amb la imatge (secció 05), i un espai industrial no diu el mateix que una sala blanca (secció 03). Exposar fotografies d'una fàbrica dins d'una fàbrica seria, en certa manera, una versió del *site* de Smithson.
 
 Abans de qualsevol exposició, fer una maqueta senzilla de la sala (cartró a escala 1:20, per exemple) amb còpies petites de les fotografies. Moure-les, canviar-ne mides i alçades i fotografiar cada opció. Permet assajar el que Bayer i Tillmans fan a la paret sense cost.
 {: .aplicacio data-label="Aplicació fotogràfica proposada: la maqueta"}

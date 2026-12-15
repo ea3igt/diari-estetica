@@ -114,7 +114,7 @@ Portada de referència: Rosalía, *Lux* (2025).[^lux]
 
 ## 2. Què he triat treballar
 
-Als apunts vaig escriure que Warhol «va treballar com a fotògraf de moda i de retrat» i ho vaig marcar en vermell per explorar. Volia saber què hi havia de cert en aquesta frase, i què en pot treure algú que, com jo, fotografia moda i retrat a Qstura. Pel camí em vaig trobar amb les seves fotografies cosides, i hi he dedicat una part pròpia.
+Als apunts vaig escriure que Warhol «va treballar com a fotògraf de moda i de retrat» i ho vaig marcar en vermell per explorar. Volia saber què hi havia de cert en aquesta frase, i què en pot treure algú que, com jo, fotografia moda i retrat a [Qstura]({{ '/projectes/#qstura' | relative_url }}), una escola de moda i costura. Pel camí em vaig trobar amb les seves fotografies cosides, i hi he dedicat una part pròpia.
 
 En va sortir un informe d'estudi, que és a l'[Annex 8]({{ '/annexos/t06-warhol-fotografia/' | relative_url }}).
 
@@ -133,7 +133,7 @@ Entre 1982 i 1987 Warhol uneix amb màquina de cosir còpies idèntiques d'una m
 
 El que més m'ha sorprès és que moltes de les que hi ha als museus es van cosir després de la seva mort, el 2004 i el 2014, a partir de les fotos que havia deixat preparades. El Reina Sofía en té almenys tres, cosides el 2004.[^reina] Si la costura converteix una foto reproductible en un objecte únic, qui n'és l'autor quan s'ha cosit anys després?
 
-Qstura és una escola de costura. A l'annex proposo cosir fotografies fetes a l'escola amb les mateixes alumnes, i tres procediments més de Warhol per assajar en retrat: un format fix de sèrie, una graella de 36 preses i un rodet diari revisat com a fulls de contactes.
+A l'annex proposo cosir fotografies fetes a l'escola amb les mateixes alumnes, i tres procediments més de Warhol per assajar en retrat: un format fix de sèrie, una graella de 36 preses i un rodet diari revisat com a fulls de contactes.
 {: .aplicacio data-label="Aplicació fotogràfica proposada"}
 
 ## 4. Associacions
