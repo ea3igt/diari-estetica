@@ -152,7 +152,16 @@ Obres de la classe. Quan l'autor té drets vigents se'n dona la fitxa i l'enlla�
 
 {% include obra.html autor="Lotte Laserstein" titol="Morning Toilette" any="1930" tecnica="Oli sobre fusta" museu="National Museum of Women in the Arts, Washington" text="La mateixa escena íntima, pintada per una dona als anys trenta: el cos sense idealitzar, ocupat en una tasca quotidiana." enllac="https://nmwa.org/art/collection/morning-toilette/" %}
 
-<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
+## 5. Reflexió personal
+
+De Warhol, el que més em va sorprendre no va ser que treballés amb fotografia de moda o que fotografiés tant, sinó que cosís fotografies. Feia temps que donava voltes a com lligar la costura i la fotografia, i això m'hi ha donat una pista. Me la quedo com a idea per a algun projecte més endavant.
+{: .veu}
+
+Pel que fa a l'alta i la baixa cultura, no faria aquesta distinció, perquè és una manera de menysprear el que fa algú. Separaria més aviat la fotografia amb intenció artística, o estètica, de la que no en té. La major part de les fotografies que es fan avui, a les xarxes socials per exemple, tenen una intenció més social que artística.
+{: .veu}
+
+Però la intenció, la fixa qui fa la foto o qui la mira? Hi ha fotografies fetes sense cap intenció artística que han acabat als museus, i a les xarxes també hi ha qui fotografia amb una intenció estètica clara. Jo crec que la vessant estètica o artística depèn més de qui la mira, de qui la rep, que no pas de qui la fa.
+{: .veu}
 
 ## 6. Fils oberts
 
