@@ -121,7 +121,16 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Tote
 
 **Una connexió meva: els *Afronauts* de Cristina de Middel.** Als apunts vaig marcar amb una estrella vermella la pregunta de si *The Afronauts* s'inspira en l'afrofuturisme. La resposta és que sí. El punt de partida és real: el 1964, l'any de la independència de Zàmbia, el mestre Edward Makuka Nkoloso va crear una acadèmia espacial pròpia per enviar africans a la Lluna i a Mart. De Middel, fotògrafa d'Alacant que venia del fotoperiodisme, va reconstruir-ne la història el 2012 amb fotografies escenificades, en un llibre autoeditat que va ser finalista del premi Deutsche Börse.[^middel] En una entrevista a *The Guardian* el 2014, ella mateixa citava entre les seves influències el cinema de ciència-ficció dels anys seixanta, l'afrofuturisme i Tintín, a més de Duane Michals i Diane Arbus.[^guardian] A la seva declaració d'artista, però, posa l'accent en una altra cosa: diu que el que li interessa és qüestionar el que acceptem com a real en una fotografia documental, i que la sèrie acaba documentant més les expectatives occidentals sobre què pot aconseguir l'Àfrica que no pas el que va passar.[^middel2] Hi ha crítics que la llegeixen en clau de retrofuturisme africà, un futur imaginat en el passat,[^retro] i el 2015 es va exposar a Syracuse dins un programa dedicat a l'afrofuturisme, *Celestial Navigation: a year into the afro future*.[^syr] Per tant, l'afrofuturisme és una influència declarada i compartida (l'espai, l'Àfrica, el futur), però el tema central de la sèrie és la veritat de la fotografia. I la pregunta d'aquest tema s'hi aplica de ple: qui explica la història de qui?
 
-<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
+## 5. Reflexió personal
+
+Les fotografies que he fet per a la Creu Roja i per a altres ONG tenien una intenció clara: fomentar la participació i la col·laboració, i fins i tot despertar vocacions en qui les mirava. Sobretot quan hi sortia gent de la Creu Roja fent la seva feina.
+{: .veu}
+
+No ho havia vist així, però fer aquestes fotografies és donar veu a les persones que hi surten. És parlar en nom seu i transmetre un missatge en nom seu.
+{: .veu}
+
+Sobre Abloh, hi he pensat després de la presentació i ara tinc dubtes. No el conec prou, però no tinc clar que tingués una vocació afrofuturista. Més aviat diria que no. Feia servir elements de la seva cultura potser per ser més punyent, més diferent o més original.
+{: .veu}
 
 ## 6. Fils oberts
 
