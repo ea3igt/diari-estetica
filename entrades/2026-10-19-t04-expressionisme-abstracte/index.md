@@ -102,11 +102,20 @@ L'escala també compta: Newman i Rothko pensaven la mida i la distància com a p
 L'exercici de classe «Rastres del moviment» demana mostrar l'empremta del gest sense mostrar clarament la persona.[^montero] La segona via s'hi acosta, però una imatge amb la ballarina ben visible no compliria aquesta condició. Són dos objectius diferents.
 {: .objeccio}
 
-<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
+## 5. Reflexió personal
+
+Entre la presència d'una figura delimitada i la immersió en el camp de color, m'inclino més cap a la immersió. Per a mi, el sentiment oceànic, o el sublim, no té tant a veure amb una figura que observa una cosa gran que té al davant com amb el que sent l'espectador quan es col·loca davant d'una imatge gran i abstracta que el transporta a una altra banda o que li fa sentir alguna cosa.
+{: .veu}
+
+Si he sentit mai alguna cosa semblant fent fotos? Potser sí, tot i que no sé si és ben bé el mateix. Em passa més amb el resultat que amb el moment de disparar. Quan he preparat un projecte i tot acaba en una fotografia final, de vegades tinc aquella sensació de «uau», que tot conflueix en una cosa més gran del que havia imaginat. Amb les fotos de la Júlia també m'ha passat una mica.
+{: .veu}
+
+On sí que l'he sentit és amb la música: la sensació d'estar immers en una cosa molt més gran. I alguna vegada davant de fotografies gairebé icòniques, com les de Sebastião Salgado o Gregory Crewdson. La primera vegada que les he vistes en gran i en directe m'han transportat, potser perquè abans hi havia hagut tota una feina de conèixer i reconèixer aquella fotografia.
+{: .veu}
 
 ## 6. Fils oberts
 
-- **La meva posició:** cap a on m'inclino, la presència de Newman o la immersió de Rothko, i què demana el meu projecte.
+- **La mida i la immersió:** m'inclino per la immersió de Rothko, i Salgado i Crewdson em van transportar quan els vaig veure en gran. Quina mida i quina distància necessita una fotografia d'*On la tela encara vola* perquè l'espectador hi entri?
 - **John Cage i *Silence*:** als apunts vaig escriure «analitzar, estudiar, aprofundir».
 - **Pollock:** als apunts vaig anotar que pintava escoltant jazz (Charlie Parker) i que hi ha una fractalitat subjacent a les seves pintures. Són dues afirmacions que encara no he comprovat; la segona és una tesi de recerca que s'ha discutit.
 - **Formalisme contra existencialisme:** Greenberg i Rosenberg, i què vol dir per a la fotografia deixar de ser una «finestra».
