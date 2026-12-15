@@ -136,7 +136,16 @@ Obres de la classe i obres representatives dels artistes que hi van sortir. Exce
 
 **Una connexió meva: la mort de l'autor i *The Designer Is Dead*.** Als apunts vaig marcar amb fletxes vermelles que la mort de l'autor de Barthes no és el mateix que la «mort del dissenyador» de Miguel Adrover. *The Designer Is Dead* és el títol del documental de Gonzalo Hergueta sobre Adrover (2025), produït per Little Spain. Es va estrenar l'agost de 2025 a l'Atlàntida Mallorca Film Fest i va arribar a les sales el 10 d'abril de 2026. El títol neix d'una frase del mateix dissenyador.[^adrover] Adrover, mallorquí, va triomfar a Nova York el 2000 amb col·leccions fetes d'apropiacions: un trenc de Burberry girat del revés, una bossa de Louis Vuitton convertida en minifaldilla, l'abric del matalàs de Quentin Crisp.[^adrover2] La diferència: Barthes parla d'on rau el significat d'una obra (passa del creador al lector), mentre que Adrover parla d'una persona que deixa enrere el paper de dissenyador dins el sistema de la moda.
 
-<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
+## 5. Reflexió personal
+
+Si entenem l'autoria com el missatge que transmet una fotografia, aquest missatge depèn tant de qui prem el disparador com de qui la mira i la interpreta. L'autoria seria la suma de la intenció de qui dispara i de la percepció de qui observa: una autoria compartida. Levine ho porta a l'extrem: a *After Walker Evans* la fotografia la va fer Evans, però el que l'obra vol dir ho decideix Levine en refotografiar-la.
+{: .veu}
+
+Les imatges generades per IA són, per a mi, el simulacre de Baudrillard fet realitat: imatges sense original, que no remeten a res que hagi existit.
+{: .veu}
+
+Al Tema 2 vaig dir que faria servir la IA per crear i que no hi posaria límits. Ara ho matiso. Sempre l'he vista com un col·lega, una contrapart que posa en dubte el que faig, m'obre la ment o m'aporta altres punts de vista sobre una idea o un resultat. Mai l'he pensada com la que produeix l'obra final, sinó com a part del procés, com a mínim en l'elaboració de les idees que hi ha darrere d'un projecte.
+{: .veu}
 
 ## 6. Fils oberts
 
