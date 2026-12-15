@@ -152,7 +152,13 @@ Obres de la classe. Totes tenen drets vigents: se'n dona la fitxa i, quan n'hi h
 
 {% include obra.html autor="Laurie Anderson" titol="O Superman" any="1981" tecnica="Cançó i videoclip" museu="Inclosa a l'àlbum Big Science (1982)" text="Una veu tractada amb vocoder, un gest repetit i una crida a una figura protectora. Tecnologia i cos a parts iguals." %}
 
-<!-- Secció 5 (reflexió personal): pendent. L'escriu Cesc. -->
+## 5. Reflexió personal
+
+*Cut Piece* és una performance extrema, però m'ha fet pensar en la responsabilitat que tenim els qui fem una feina artística en què intervenen persones. Quan fotografio algú, jo decideixo i l'altra persona s'exposa. Encara que només sigui per això, ocupo una posició de poder, i la persona fotografiada es pot sentir incòmoda. Em va fer donar voltes a la relació entre el fotògraf i qui es deixa fotografiar, i a fins on arriba la responsabilitat de cadascú.
+{: .veu}
+
+L'altra idea va ser girar la de Yoko Ono. A *Cut Piece* el públic treu: desfà, peça a peça, el que hi ha. A la meva proposta el públic deixa. Partiria d'un tot, una tela gran, que el públic aniria tallant en trossos petits, i amb aquests trossos s'aniria construint una composició nova a mesura que la gent passés per l'exposició. És una idea que encara vull madurar.
+{: .veu}
 
 ## 6. Fils oberts
 
