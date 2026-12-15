@@ -149,10 +149,9 @@ Al Tema 2 vaig dir que faria servir la IA per crear i que no hi posaria límits.
 
 ## 6. Fils oberts
 
-- **La mort de l'autor en fotografia:** Levine refotografiant Evans planteja de ple una pregunta que em toca: qui és l'autor d'una fotografia, qui prem el disparador o qui decideix què significa?
+- **L'autoria compartida i la intenció del T06:** si decideix qui mira, què hi posa qui dispara?
 - **Barthes, Margiela i Adrover:** treballat a l'[Annex 11]({{ '/annexos/t09-qui-signa-obra/' | relative_url }}). Queda pendent veure els dos documentals.
 - **La citació com a eina:** Wiley pren la composició de David per canviar-ne el protagonista. Té a veure amb la fotografia escenificada que faig a *Als que es queden*.
-- **El simulacre avui:** si Baudrillard ja parlava de còpies sense original el 1981, què diria de les imatges generades per IA?
 - **Saturació d'imatges:** «les imatges circulen més ràpid que les idees» descriu millor el 2026 que els vuitanta.
 - **Pastitx i música:** DJ Shadow, el *sampling* i Rosalía. On s'acaba l'homenatge i comença el pastitx? (Curiositat: el 2025 Adrover va rebutjar públicament una col·laboració amb Rosalía.[^rosalia])
 
