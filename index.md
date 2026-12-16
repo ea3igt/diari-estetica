@@ -22,6 +22,8 @@ Textos de referència del diari: [Bibliografia]({{ '/bibliografia/' | relative_u
 
 Cada sessió de classe és una entrada del diari. Quan un tema m'ha portat a estudiar-lo més a fons, l'informe complet hi apareix al costat com a annex.
 
+El treball a classe, els exemples que hem visionat, les converses creuades i les preguntes de la professora m'han portat sovint a connexions amb conceptes previs o amb projectes actuals. Aquestes connexions m'han fet explorar camins que m'han semblat interessants. A cada tema he decidit aprofundir en determinats aspectes que, per una raó o una altra, em cridaven l'atenció i enriquien i eixamplaven el meu coneixement artístic. Els annexos són aquests aprofundiments; si es té poc temps, la síntesi i la reflexió personal de cada entrada en recullen l'essencial.
+
 {% assign entrades = site.pages | where: "layout", "entrada" | where: "tipus", "classe" | sort: "date" %}
 {% assign annexos = site.pages | where: "tipus", "annex" | sort: "tema" %}
 {% capture temes_amb_entrada %}{% for e in entrades %}|{{ e.tema }}|{% endfor %}{% endcapture %}
