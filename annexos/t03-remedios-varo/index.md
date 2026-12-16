@@ -361,6 +361,6 @@ Els números entre claudàtors del text remeten a aquestes fonts (estil APA 7). 
 
 **31.** Montero, V. (2026). *Tema 3: El surrealisme i l’inconscient (1920-1940)* [Diapositives de classe, 38 pàgines]. Estètica i Teoria de l’Art, ERAM. Material no publicable.
 
-**32.** Wikipedia. (2026). *Annunciation (Fra Angelico, Madrid)*. Font d’orientació. [https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_Madrid)](https://en.wikipedia.org/wiki/Annunciation_%28Fra_Angelico,_Madrid%29)
+**32.** Wikipedia. (2026). *Annunciation (Fra Angelico, Madrid)*. Font d’orientació. [https://en.wikipedia.org/wiki/Annunciation\_\(Fra\_Angelico,\_Madrid\)](https://en.wikipedia.org/wiki/Annunciation_%28Fra_Angelico,_Madrid%29)
 
 **Material de classe:** apunts propis de la sessió del 5 d’octubre de 2026 (llibreta, p. 79-80) i diapositives de la professora [31].

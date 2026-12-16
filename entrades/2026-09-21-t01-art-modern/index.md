@@ -81,6 +81,12 @@ Tres obres del Timeline que ho expliquen bé:
 A classe em va interessar el Constructivisme rus perquè no tenia gaire clar què era. El vaig relacionar amb la Nova Objectivitat alemanya.
 {: .veu}
 
+Aquest tema em va servir per posar en perspectiva com els diferents moviments artístics s'insereixen en un temps que els explica. Gairebé sempre es manifesten com a reacció o com a contraposició a un moviment anterior, i ajuden a entendre com era la societat en aquell moment i com anava canviant. Entenc que els moviments artístics anticipen els canvis socials i, en alguns casos, els acompanyen i els reforcen.
+{: .veu}
+
+Veure tot un segle artístic en perspectiva t'ajuda a ordenar-lo i a visualitzar-lo de forma clara.
+{: .veu}
+
 ## 6. Fils oberts
 
 - El Constructivisme rus i la Nova Objectivitat alemanya, per treballar més endavant. Una pista que hi lliga: el 1928 la revista *Sovetskoe foto* va acusar Rodchenko d'haver copiat temes i composicions de Moholy-Nagy i d'Albert Renger-Patzsch, un dels fotògrafs de la Nova Objectivitat; Rodchenko s'hi va defensar a *Novyi lef*.[^novyilef]

@@ -138,7 +138,7 @@ Referències amb dades bibliogràfiques d'estil APA i numeració interna per fac
 
 **6.** Queensland Art Gallery \| Gallery of Modern Art. (s. d.). *Kusama's Obliteration room*. [https://collection.qagoma.qld.gov.au/node/48886](https://collection.qagoma.qld.gov.au/node/48886)
 
-**7.** *"Untitled" (Portrait of Ross in L.A.)*. (s. d.). A *Wikipedia*. [https://en.wikipedia.org/wiki/%22Untitled%22_(Portrait_of_Ross_in_L.A.)](https://en.wikipedia.org/wiki/%22Untitled%22_%28Portrait_of_Ross_in_L.A.%29) (consulta d'orientació)
+**7.** *"Untitled" (Portrait of Ross in L.A.)*. (s. d.). A *Wikipedia*. [https://en.wikipedia.org/wiki/%22Untitled%22\_\(Portrait\_of\_Ross\_in\_L.A.\)](https://en.wikipedia.org/wiki/%22Untitled%22_%28Portrait_of_Ross_in_L.A.%29) (consulta d'orientació)
 
 **8.** The Museum of Modern Art. (s. d.). *Hélio Oiticica. P16 Parangolé Cape 12 "From Adversity We Live"* (844.2016). [https://www.moma.org/collection/works/205970](https://www.moma.org/collection/works/205970)
 
