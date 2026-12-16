@@ -141,6 +141,8 @@ Sobre Abloh, hi he pensat després de la presentació i ara tinc dubtes. No el c
 - **El mural com a obra col·lectiva:** Judith F. Baca fa obres amb el barri, no sobre el barri.
 - **Lligam amb el Tema 9:** Kehinde Wiley, que substitueix Napoleó per un jove negre, és apropiació i també política d'identitat.
 
+El balanç de tot el diari és a la [síntesi]({{ '/entrades/2026-12-16-sintesi/' | relative_url }}).
+
 ## 7. Referències
 
 [^montero]: Montero, V. (2026). *Tema 10: Polítiques d'identitat i multiculturalisme (1980-2000)* [Material de classe]. ERAM, Universitat de Girona.

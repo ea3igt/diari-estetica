@@ -4,8 +4,9 @@ Ordre de lectura: per tema; dins de cada tema, primer l'entrada de classe i desp
 {% endcomment %}
 {%- assign claus = "" -%}
 {%- for p in site.pages -%}
-  {%- if p.tipus == "classe" or p.tipus == "annex" -%}
+  {%- if p.tipus == "classe" or p.tipus == "annex" or p.tipus == "síntesi" -%}
     {%- assign t = p.tema | plus: 100 | append: "" -%}
+    {%- if p.tipus == "síntesi" -%}{%- assign t = "199" -%}{%- endif -%}
     {%- if p.tipus == "classe" -%}{%- assign o = "0" -%}{%- else -%}{%- assign o = "1" -%}{%- endif -%}
     {%- assign n = p.title | remove: "Annex " | split: " " | first | plus: 100 | append: "" -%}
     {%- if p.tipus == "classe" -%}{%- assign n = "100" -%}{%- endif -%}

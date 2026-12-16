@@ -50,3 +50,8 @@ Cada sessió de classe és una entrada del diari. Quan un tema m'ha portat a est
 </tbody>
 </table>
 </div>
+
+## Síntesi
+
+Per tancar el diari: [Què ha canviat en la meva manera de mirar]({{ '/entrades/2026-12-16-sintesi/' | relative_url }}).
+
