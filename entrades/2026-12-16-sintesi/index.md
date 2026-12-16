@@ -12,6 +12,9 @@ us_ia: "Text meu, escrit a mà a partir d'unes preguntes que em va proposar Clau
 Abans mirava la composició, la llum, els colors, l'enquadrament i els possibles referents. Ara miro més enllà: què hi aporta l'artista i què hi aporta l'espectador. Miro si hi ha lloc per a la interpretació o si la mirada és dirigida, si el context modifica, condiciona o enriqueix l'obra, i com dialoga l'obra amb el seu entorn i amb les altres obres amb les quals comparteix l'espai i el temps.
 {: .veu}
 
+Un dels primers canvis va ser aquest: ara, quan penso si un objecte és art o no ho és, ho separo de si m'agrada o no, i de si és bo o no ho és.
+{: .veu}
+
 ## De l'autor a qui mira
 
 M'hi reconec: he passat de mirar l'autor a mirar qui llegeix la imatge. Ara penso que sovint l'autoria és compartida, encara que potser no sigui la intenció de l'artista. L'espectador aporta les seves vivències al significat d'una creació artística. Penso que la fotografia i l'art en general no són un llenguatge en sentit estricte, perquè sempre estan oberts a interpretacions particulars que escapen a la voluntat o a la intenció de l'artista.
@@ -19,7 +22,7 @@ M'hi reconec: he passat de mirar l'autor a mirar qui llegeix la imatge. Ara pens
 
 ## Davant la càmera
 
-Davant la càmera sempre he tingut, o he intentat tenir, una actitud responsable, de respecte i d'empatia cap a la persona retratada, sobretot quan està sola i és l'únic centre d'atenció. Dels exemples extrems que hem vist durant l'assignatura, *Cut Piece*, de Yoko Ono, és l'obra que més em va impactar i la que me'n va fer més conscient. Tots aquests exemples m'han fet reafirmar les meves conviccions.
+Davant la càmera sempre he tingut, o he intentat tenir, una actitud responsable, de respecte i d'empatia cap a la persona retratada, sobretot quan està sola i és l'únic centre d'atenció. Dels exemples extrems que hem vist durant l'assignatura, *Cut Piece*, de Yoko Ono, és l'obra que més em va impactar i la que me'n va fer més conscient: quan fotografio algú, jo decideixo i l'altra persona s'exposa. Tots aquests exemples m'han fet reafirmar les meves conviccions.
 {: .veu}
 
 Durant l'assignatura també m'he adonat d'una realitat: quan faig fotografia, sobretot documental o de reportatge, parlo en nom de qui hi surt.
@@ -45,6 +48,7 @@ Hi ha molts fils que voldria continuar quan acabi l'assignatura, però els que a
 
 ## On són aquests fils al diari
 
+- **Abans i ara:** [Tema 2]({{ '/entrades/2026-09-28-t02-art-idea-institucio/' | relative_url }}) (si és art, si m'agrada, si és bo).
 - **De l'autor a qui mira:** [Tema 6]({{ '/entrades/2026-11-02-t06-pop-art/' | relative_url }}) (qui decideix què és una fotografia), [Tema 9]({{ '/entrades/2026-11-23-t09-postmodernisme-apropiacio/' | relative_url }}) (l'autoria compartida) i [Tema 10]({{ '/entrades/2026-11-30-t10-politiques-identitat/' | relative_url }}) (el dubte sobre la meva presentació d'Abloh).
 - **Davant la càmera:** [Tema 7]({{ '/entrades/2026-11-09-t07-body-art/' | relative_url }}) (*Cut Piece* i el consentiment) i [Tema 10]({{ '/entrades/2026-11-30-t10-politiques-identitat/' | relative_url }}) (la fotografia per a la [Creu Roja]({{ '/projectes/#creu-roja' | relative_url }})).
 - **L'espai i el projecte:** [Tema 4]({{ '/entrades/2026-10-19-t04-expressionisme-abstracte/' | relative_url }}) (l'escala i la distància), [Tema 5]({{ '/entrades/2026-10-26-t05-minimalisme/' | relative_url }}) (el lloc on es mostra la fotografia), [Tema 7]({{ '/entrades/2026-11-09-t07-body-art/' | relative_url }}) (l'acció del visitant) i [Tema 8]({{ '/entrades/2026-11-16-t08-videoart-nous-mitjans/' | relative_url }}) (el so que respon). El projecte és a la pàgina de [projectes]({{ '/projectes/#on-la-tela' | relative_url }}).
