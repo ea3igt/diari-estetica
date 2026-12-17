@@ -89,7 +89,10 @@ Les noies que broden el món i la que hi amaga la seva fugida dins el brodat só
 
 ## 5. Reflexió personal
 
-Per a mi, Remedios Varo és catalana per accident i espanyola per la família. Entenc, però, que en alguns escrits se la consideri una artista mexicana, perquè va desenvolupar la major part de la seva carrera a Mèxic.
+Per a mi, Remedios Varo, catalana de naixement i considerada «mexicana» perquè és on va desenvolupar gairebé tota la seva obra artística, ha estat un magnífic descobriment. No podia entendre com una figura tan rellevant del panorama artístic del nostre país m'hagués passat tan desapercebuda i tingués tan poc ressò a la nostra societat.
+{: .veu}
+
+Després he comprovat que en cercles artístics és una artista molt considerada i apreciada, amb infinitat de reportatges i documentals sobre la seva obra i la seva vida artística. També he pogut comprovar que, en parlar d'ella i de la seva obra, hi havia més gent que la coneixia del que jo m'imaginava. Celebro que sigui així i espero que a poc a poc es vagi fent un lloc entre els artistes d'aquest país. Per a mi serà una font d'inspiració que de ben segur faré servir en els meus treballs artístics.
 {: .veu}
 
 De les idees de Freud, la que sento més a prop és potser el somni. Tot i així, encara no tinc prou experiència en el món artístic de la fotografia per identificar-me clarament amb cap dels aspectes que assenyala.
