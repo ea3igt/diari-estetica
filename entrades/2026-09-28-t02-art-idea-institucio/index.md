@@ -93,7 +93,10 @@ L'obra sembla repetir l'esquema de Plató (Idea, objecte, còpia). Però la defi
 
 ## 5. Reflexió personal
 
-L'informe del Tema 2 m'ha servit per ubicar-me. Ara, quan penso o raono si un objecte és art o no ho és, ho separo de si m'agrada o no, i de si és bo o no ho és.
+L'informe del Tema 2 m'ha servit per ubicar-me. Tenir una perspectiva històrica m'ha permès entendre com diferents pensadors i artistes s'han plantejat la pregunta de com hem d'avaluar si una cosa és art o no ho és. L'increment en la diversitat de formats, l'evolució dels estils artístics i la incorporació de la tecnologia han fet que la percepció d'una obra com a artística hagi anat mutant o evolucionant per tal de respondre adequadament a la pregunta. M'ha agradat la discussió que va sorgir a classe sobre aquest concepte d'obra artística i veure les diferents opinions que hi havia. És difícil arribar a un consens sobre la consideració artística d'una obra. Jo em quedo amb la intenció del creador, immers en un context social determinat.
+{: .veu}
+
+Ara, quan em plantejo si un objecte és art o no ho és, ho separo de si m'agrada o no m'agrada, i de si és bo o no ho és.
 {: .veu}
 
 Pel que fa a la IA, sí que la faria servir en el procés de creació. No hi posaria el límit enlloc: depèn de l'obra.
