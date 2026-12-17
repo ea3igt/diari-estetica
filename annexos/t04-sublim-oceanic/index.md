@@ -36,7 +36,7 @@ Rothko, per la seva banda, rebutja que el sentit de la pintura s'esgoti en les r
 
 {% include obra.html autor="Barnett Newman" titol="Vir Heroicus Sublimis" any="1950-1951" tecnica="Oli sobre tela · 242,2 × 541,7 cm" museu="The Museum of Modern Art, Nova York [4]" text="El títol es pot traduir com «Home heroic i sublim». La relació entre camp vermell, franges verticals i espectador permet preguntar-se com una pintura pot plantejar una experiència existencial sense representar una figura humana." enllac="https://www.moma.org/collection/works/79250" %}
 
-{% include obra.html autor="Mark Rothko" titol="No. 5/No. 22" any="1950 (datat 1949 al revers)" tecnica="Oli sobre tela · 297 × 272 cm" museu="The Museum of Modern Art, Nova York [2, p. 11]" text="Els blocs de color es disposen verticalment, amb vores irregulars. La datació doble correspon a la catalogació del MoMA; no s'ha de simplificar a «1949» ni interpretar com dos quadres diferents." %}
+{% include obra.html autor="Mark Rothko" titol="No. 5/No. 22" any="1950 (datat 1949 al revers)" tecnica="Oli sobre tela · 297 × 272 cm" museu="The Museum of Modern Art, Nova York [2, p. 11]" text="Els blocs de color es disposen verticalment, amb vores irregulars. La datació doble correspon a la catalogació del MoMA; no s'ha de simplificar a «1949» ni interpretar com dos quadres diferents." enllac="https://www.moma.org/collection/works/80566" %}
 
 ## 02 · El sublim: de Burke i Kant a Newman
 
