@@ -131,6 +131,7 @@ Amb *On la tela encara vola* no he pensat tant en l'espai com en la disposició:
 - **Música minimalista i dansa contemporània**, i el meu projecte *On la tela encara vola*.
 - **El silenci visual de Jil Sander** i la meva feina com a fotògraf de [Qstura]({{ '/projectes/#qstura' | relative_url }}).
 - **Videoart: el cos i el temps** en Paik i Nauman.
+- **La disposició de l'exposició d'*On la tela encara vola*:** al final del curs en vaig dibuixar un primer esbós, que és a la [síntesi]({{ '/entrades/2026-12-16-sintesi/#lespai-i-el-projecte' | relative_url }}).
 
 ## 7. Referències
 

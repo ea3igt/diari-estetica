@@ -92,6 +92,8 @@ Veure un període artístic llarg en perspectiva t'ajuda a ordenar-lo i a visual
 
 ## 7. Referències
 
+Baudelaire, Foster et al., Gombrich i Scharf són lectures recomanades al material de classe; no les he consultat directament.
+
 Baudelaire, C. (1859). Le public moderne et la photographie. A *Salon de 1859*.
 
 Benjamin, W. (1936). L'œuvre d'art à l'époque de sa reproduction mécanisée. *Zeitschrift für Sozialforschung, 5*(1), 40-68.

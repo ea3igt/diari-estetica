@@ -10,7 +10,7 @@ Al llarg del diari relaciono els temes de classe amb la meva pràctica fotogràf
 
 ### *On la tela encara vola* · T04, T05, T07, T08 {#on-la-tela}
 
-Projecte fotogràfic en curs a l'antiga fàbrica Gassol-Monar de Salt, amb la Júlia, actriu i ballarina, com a col·laboradora creativa. El projecte se centra en la memòria del lloc. En aquests moments imagino una exposició amb una acció en què el públic talla teles (T07) i una gran fotografia amb música generativa que respon als visitants (T08).
+Projecte fotogràfic en curs a l'antiga fàbrica Gassol-Monar de Salt, amb la Júlia, actriu i ballarina, com a col·laboradora creativa. El projecte se centra en la memòria del lloc. En aquests moments imagino una exposició amb una acció en què el públic talla teles (T07) i una gran fotografia amb música generativa que respon als visitants (T08). Un primer esbós de la sala és a la [síntesi]({{ '/entrades/2026-12-16-sintesi/#lespai-i-el-projecte' | relative_url }}).
 
 {% include galeria.html ruta="/img/projectes/on-la-tela/" estil="destacada" peu="<em>On la tela encara vola</em>. Fotografies de l'autor." %}
 
