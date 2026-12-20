@@ -2,9 +2,12 @@
 Galeria d'imatges d'una carpeta de la pàgina (p. ex. "apunts" o "img").
 Ús: {% include galeria.html carpeta="apunts" peu="Apunts de la sessió" %}
 Mostra totes les imatges (.jpg, .jpeg, .png, .webp) de la carpeta, ordenades per nom.
+Opcions: ruta="/img/projectes/qstura/" (carpeta absoluta, en lloc de carpeta)
+         estil="destacada" (primera foto a tota l'amplada i la resta en dues columnes, format 3:2)
+         estil="tres" (tres columnes, format 3:2) · estil="sola" (una foto a tota l'amplada)
 {% endcomment %}
-{% assign dir = page.dir | append: include.carpeta | append: "/" %}
-<figure class="galeria">
+{% if include.ruta %}{% assign dir = include.ruta %}{% else %}{% assign dir = page.dir | append: include.carpeta | append: "/" %}{% endif %}
+<figure class="galeria{% if include.estil %} galeria-{{ include.estil }}{% endif %}">
   <div class="galeria-graella">
   {% for f in site.static_files %}
     {% if f.path contains dir %}{% assign ext = f.extname | downcase %}

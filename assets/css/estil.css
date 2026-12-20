@@ -114,6 +114,12 @@ h3 { font-size: 1.15rem; font-weight: 600; color: var(--accent); margin: 2.2rem 
 .galeria-graella { display: grid; grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr)); gap: .6rem; }
 .galeria-graella img { width: 100%; aspect-ratio: 1; object-fit: cover; cursor: zoom-in; }
 figcaption { font-family: var(--sans); font-size: .72rem; color: var(--ink-soft); margin-top: .5rem; }
+.galeria-destacada .galeria-graella, .galeria-tres .galeria-graella, .galeria-sola .galeria-graella { grid-template-columns: repeat(2, 1fr); }
+.galeria-tres .galeria-graella { grid-template-columns: repeat(3, 1fr); }
+.galeria-sola .galeria-graella { grid-template-columns: 1fr; }
+.galeria-destacada .galeria-graella img, .galeria-tres .galeria-graella img, .galeria-sola .galeria-graella img { aspect-ratio: 3 / 2; }
+.galeria-destacada .galeria-graella a:first-child { grid-column: 1 / -1; }
+@media (max-width: 560px) { .galeria-tres .galeria-graella { grid-template-columns: repeat(2, 1fr); } }
 
 /* Component: Cronologia */
 .cronologia { margin: 2rem 0; font-family: var(--sans); font-size: .78rem; }
