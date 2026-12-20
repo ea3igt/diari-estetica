@@ -36,6 +36,12 @@ Com que *On la tela encara vola* era el projecte més actiu durant l'assignatura
 Totes les idees de l'assignatura hi han anat trobant un espai o un encaix, especialment el lloc, la interacció amb l'espai i amb possibles objectes, i les accions dels espectadors, que poden complementar l'obra. Fer servir música o so que respon al públic és una idea que ja tenia i que he vist complementada amb les obres de diferents artistes.
 {: .veu}
 
+{% assign esbos = '/entrades/2026-12-16-sintesi/img/esbos-sala.jpg' | relative_url %}
+<figure class="galeria">
+  <a href="{{ esbos }}" data-ampliar><img src="{{ esbos }}" alt="Esbós de la planta d'una sala d'exposició per a On la tela encara vola" loading="lazy"></a>
+  <figcaption>Esbós de l'autor: possible distribució de la sala d'exposició d'<em>On la tela encara vola</em>. Combina idees sorgides durant el curs. A prop de l'entrada, la tela que el públic talla i diposita en un tub transparent de metacril·lat (T07). A l'estança central, una pantalla i quatre altaveus per a la música generativa (T08). A les parets, les fotografies del projecte amb la ballarina.</figcaption>
+</figure>
+
 ## La IA
 
 Per a mi la IA és un company de viatge, un col·lega per contrastar idees, obrir ventalls de possibilitats, ordenar escenaris, recordar opcions i relacionar tot el que va sorgint en el decurs i l'evolució del projecte. Cal orientar-la i supervisar-la perquè el resultat s'adeqüi a les meves idees i a la meva manera de fer i de dir. Ara tinc el repte que m'ajudi a acotar les opcions i a prendre les millors decisions per enriquir la meva producció artística.
