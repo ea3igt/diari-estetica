@@ -36,6 +36,8 @@ Fotografia escenificada sobre la transmissió de valors entre generacions, a par
 
 Col·laboracions de fotografia social, com les que he fet per a altres ONG.
 
+{% include galeria.html ruta="/img/projectes/creu-roja/" estil="tres" peu="Creu Roja. Fotografies de l'autor." %}
+
 ### Francesc Font · annexos del T04 i del T05 {#francesc-font}
 
 Professor de l'ERAM, de l'assignatura *Teoria i anàlisi de la imatge*, que em fa de mentor en alguns dels meus projectes de fotografia.
