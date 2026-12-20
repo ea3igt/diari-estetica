@@ -2,7 +2,7 @@
 layout: entrada
 title: "Annex 11 · Qui signa l'obra?"
 subtitol: "Informe d'estudi del Tema 9: Barthes, Margiela i Adrover, tres maneres de fer desaparèixer l'autor que no volen dir el mateix"
-date: 2026-11-23
+date: 2026-11-30
 tema: 9
 tipus: annex
 us_ia: "Informe d'estudi elaborat amb ajuda d'IA (Claude) a partir de la meva tria de fil i de la connexió que vaig anotar a classe entre Barthes i Adrover: recerca i verificació de fonts, comparació i preguntes, validades per mi. Detall a la metodologia."
