@@ -10,7 +10,7 @@ Ordre de lectura: per tema; dins de cada tema, primer l'entrada de classe i desp
     {%- if p.tipus == "classe" -%}{%- assign o = "0" -%}{%- else -%}{%- assign o = "1" -%}{%- endif -%}
     {%- assign n = p.title | remove: "Annex " | split: " " | first | plus: 100 | append: "" -%}
     {%- if p.tipus == "classe" -%}{%- assign n = "100" -%}{%- endif -%}
-    {%- capture clau -%}{{ t }}{{ o }}{{ n }}¦{{ p.url }}¦{% if p.tipus == "classe" %}Tema {{ p.tema }} · {% endif %}{{ p.title }}{%- endcapture -%}
+    {%- capture clau -%}{{ t }}{{ o }}{{ n }}¦{{ p.url }}¦{% if p.tipus == "classe" %}{% if p.etiqueta_nav %}{{ p.etiqueta_nav }}{% else %}Tema {{ p.tema }}{% endif %} · {% endif %}{{ p.title }}{%- endcapture -%}
     {%- assign claus = claus | append: clau | append: "¤" -%}
   {%- endif -%}
 {%- endfor -%}

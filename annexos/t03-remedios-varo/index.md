@@ -295,6 +295,8 @@ Preguntes per a la reflexió personal de l’entrada del diari. No tenen respost
 - L’exili com a pàtria: hi ha cap lloc de la meva vida que senti «meu» sense haver-hi nascut?
 - Giotto, Fra Angelico i Varo: què veig en comú en com construeixen l’espai?
 
+Afegit el 21/12: la comparació entre Varo i Hilma af Klint és a l'[Annex 13]({{ '/annexos/t11-af-klint-varo/' | relative_url }}).
+
 ## Referències i lectures
 
 Els números entre claudàtors del text remeten a aquestes fonts (estil APA 7). Enllaços consultats el 5 d’octubre de 2026. La Viquipèdia s’ha fet servir per orientar-se: les dades que se’n prenen remeten a les biografies que cita, principalment Kaplan (1988, 2000) i Tibol (2014).

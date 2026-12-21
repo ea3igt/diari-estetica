@@ -31,3 +31,7 @@
 - num: 10
   titol: "Polítiques d'identitat i multiculturalisme (1980-2000)"
   moodle: "https://moodle.udg.edu/mod/resource/view.php?id=1975562"
+# Sessió fora del temari: no té diapositives. etiqueta substitueix el número a la portada.
+- num: 11
+  etiqueta: "+"
+  titol: "Sessió addicional: documental Beyond the Visible – Hilma af Klint"

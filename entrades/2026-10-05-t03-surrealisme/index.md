@@ -107,7 +107,7 @@ Quant a la pregunta que em vaig apuntar a classe, entenc que aquest alliberament
 
 ## 6. Fils oberts
 
-- **Kandinsky**, que vaig marcar amb una estrella: l'artista com a guia espiritual que vol anar més enllà del món visible. Varo no és abstracta, però comparteix aquest projecte.
+- **Kandinsky**, que vaig marcar amb una estrella: l'artista com a guia espiritual que vol anar més enllà del món visible. Varo no és abstracta, però comparteix aquest projecte. Hi vaig tornar a la sessió addicional del 21/12: l'[Annex 13]({{ '/annexos/t11-af-klint-varo/' | relative_url }}) compara Varo amb Hilma af Klint.
 - **«S'allibera l'art de la raó. Això no va passar abans?»**: el somni i el fantàstic són molt anteriors al 1924; la novetat del surrealisme és convertir-ho en programa, amb la psicoanàlisi com a base.
 - **Una entrada fora d'aula:** des de 2016, Anglès té una ruta amb dinou plaques dedicades a Varo.[^puntavui]
 - **La influència dels primitius italians** en Varo: la suggereix la classe, però cap font consultada no la documenta.
